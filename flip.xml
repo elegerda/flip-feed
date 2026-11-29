@@ -131,7 +131,7 @@
     <name>21st Century Calcium 500+D3 90 tablets (5mcg) оранжевый</name>
     <price>3148</price>
     <saleprice>2990</saleprice>
-    <count>4</count>
+    <count>3</count>
   </offer>
   <offer>
     <code>740985275290</code>
@@ -264,7 +264,7 @@
     <name>21st Century One Daily Women's 100 таблеток</name>
     <price>4516</price>
     <saleprice>4290</saleprice>
-    <count>11</count>
+    <count>10</count>
   </offer>
   <offer>
     <code>740985273098</code>
@@ -369,7 +369,7 @@
     <name>21st Century Vitamin C 1000 мг 60 таблеток</name>
     <price>3464</price>
     <saleprice>3290</saleprice>
-    <count>9</count>
+    <count>8</count>
   </offer>
   <offer>
     <code>740985280300</code>
@@ -1209,7 +1209,7 @@
     <name>Doctor's Best High Absorption Magnesium 200mg,240 tabletes</name>
     <price>16622</price>
     <saleprice>15790</saleprice>
-    <count>40</count>
+    <count>39</count>
   </offer>
   <offer>
     <code>753950000254</code>
@@ -1237,7 +1237,7 @@
     <name>Doctor's Best Vitamin D3 5.000 iu 180 softgels</name>
     <price>9082</price>
     <saleprice>4541</saleprice>
-    <count>231</count>
+    <count>230</count>
   </offer>
   <offer>
     <code>670480981207</code>
@@ -1657,7 +1657,7 @@
     <name>Life Flo Iodine orange flavor 59 ml</name>
     <price>5043</price>
     <saleprice>4790</saleprice>
-    <count>66</count>
+    <count>65</count>
   </offer>
   <offer>
     <code>645951405308</code>
@@ -2294,7 +2294,7 @@
     <name>NaturesPlus Комплекс железа Hema Plex 85 мг №60 softgels</name>
     <price>8095</price>
     <saleprice>7690</saleprice>
-    <count>5</count>
+    <count>4</count>
   </offer>
   <offer>
     <code>097467037601</code>
@@ -2451,6 +2451,13 @@
     <count>3</count>
   </offer>
   <offer>
+    <code>733739047731</code>
+    <name>NOW Chaste Berry Vitex Extract 300 мг капсулы 90 шт</name>
+    <price>16095</price>
+    <saleprice>15290</saleprice>
+    <count>2</count>
+  </offer>
+  <offer>
     <code>733739029621</code>
     <name>NOW Super Enzymes таблетки 180 шт</name>
     <price>22937</price>
@@ -2504,7 +2511,7 @@
     <name>NOW MELATONIN 3mg 90 LOZ</name>
     <price>4937</price>
     <saleprice>4690</saleprice>
-    <count>97</count>
+    <count>95</count>
   </offer>
   <offer>
     <code>733739046062</code>
@@ -2567,7 +2574,7 @@
     <name>NOW VIT D-3 5,000 IU 30 SGELS</name>
     <price>2832</price>
     <saleprice>2690</saleprice>
-    <count>77</count>
+    <count>75</count>
   </offer>
   <offer>
     <code>733739047045</code>
@@ -4093,7 +4100,7 @@
     <name>Solaray Magnesium Glycinate 350 mg 120 veg caps</name>
     <price>10411</price>
     <saleprice>9890</saleprice>
-    <count>2</count>
+    <count>1</count>
   </offer>
   <offer>
     <code>76280627541</code>
@@ -4339,13 +4346,6 @@
     <price>12832</price>
     <saleprice>12190</saleprice>
     <count>4</count>
-  </offer>
-  <offer>
-    <code>733739047731</code>
-    <name>NOW Chaste Berry Vitex Extract 300 мг капсулы 90 шт</name>
-    <price>16095</price>
-    <saleprice>15290</saleprice>
-    <count>2</count>
   </offer>
   <offer>
     <code>021078027829</code>
@@ -4595,8 +4595,8 @@
   <offer>
     <code>878941000065</code>
     <name>Trace minerals Trace Mineral Drops 118 ml</name>
-    <price>34306</price>
-    <saleprice>32590</saleprice>
+    <price>34516</price>
+    <saleprice>32790</saleprice>
     <count>0</count>
   </offer>
   <offer>
@@ -4630,8 +4630,8 @@
   <offer>
     <code>023249010180</code>
     <name>SR Collagen Peptides 454 g</name>
-    <price>26095</price>
-    <saleprice>24790</saleprice>
+    <price>26832</price>
+    <saleprice>25490</saleprice>
     <count>1</count>
   </offer>
   <offer>
@@ -4658,8 +4658,8 @@
   <offer>
     <code>076791002127</code>
     <name>Hobe Labs Energizer 237 ml</name>
-    <price>15990</price>
-    <saleprice>15190</saleprice>
+    <price>16095</price>
+    <saleprice>15290</saleprice>
     <count>0</count>
   </offer>
   <offer>
@@ -4679,8 +4679,8 @@
   <offer>
     <code>635824000501</code>
     <name>North American Herb Spice Oreganol 60 gelcaps</name>
-    <price>28095</price>
-    <saleprice>26690</saleprice>
+    <price>28306</price>
+    <saleprice>26890</saleprice>
     <count>0</count>
   </offer>
   <offer>
@@ -4707,8 +4707,8 @@
   <offer>
     <code>665553202143</code>
     <name>Allmax Vitaform for men 60 tablets мужские классные витамины</name>
-    <price>11569</price>
-    <saleprice>10990</saleprice>
+    <price>13569</price>
+    <saleprice>12890</saleprice>
     <count>0</count>
   </offer>
   <offer>
@@ -4749,8 +4749,8 @@
   <offer>
     <code>354973324312</code>
     <name>Hyland's Naturals kids Cold &amp; Cough Daytime natural grape flavor 118 ml</name>
-    <price>10306</price>
-    <saleprice>9790</saleprice>
+    <price>10937</price>
+    <saleprice>10390</saleprice>
     <count>0</count>
   </offer>
   <offer>
@@ -5024,14 +5024,14 @@
     <name>21st Century One Daily Women's 100 таблеток</name>
     <price>4516</price>
     <saleprice>4290</saleprice>
-    <count>11</count>
+    <count>10</count>
   </offer>
   <offer>
     <code>2038561616024</code>
     <name>21st Century One Daily Women's 100 таблеток</name>
     <price>4516</price>
     <saleprice>4290</saleprice>
-    <count>11</count>
+    <count>10</count>
   </offer>
   <offer>
     <code>2037719929412</code>
@@ -5535,7 +5535,7 @@
     <name>Doctor's Best High Absorption Magnesium 200mg,240 tabletes</name>
     <price>16622</price>
     <saleprice>15790</saleprice>
-    <count>40</count>
+    <count>39</count>
   </offer>
   <offer>
     <code>2039133368853</code>
@@ -5577,21 +5577,21 @@
     <name>Doctor's Best Vitamin D3 5.000 iu 180 softgels</name>
     <price>9082</price>
     <saleprice>4541</saleprice>
-    <count>231</count>
+    <count>230</count>
   </offer>
   <offer>
     <code>2036974020322</code>
     <name>Doctor's Best Vitamin D3 5.000 iu 180 softgels</name>
     <price>9082</price>
     <saleprice>4541</saleprice>
-    <count>231</count>
+    <count>230</count>
   </offer>
   <offer>
     <code>2037604971533</code>
     <name>Doctor's Best Vitamin D3 5.000 iu 180 softgels</name>
     <price>9082</price>
     <saleprice>4541</saleprice>
-    <count>231</count>
+    <count>230</count>
   </offer>
   <offer>
     <code>2037596733829</code>
@@ -6116,14 +6116,14 @@
     <name>NaturesPlus Комплекс железа Hema Plex 85 мг №60 softgels</name>
     <price>8095</price>
     <saleprice>7690</saleprice>
-    <count>5</count>
+    <count>4</count>
   </offer>
   <offer>
     <code>2040549110325</code>
     <name>NaturesPlus Комплекс железа Hema Plex 85 мг №60 softgels</name>
     <price>8095</price>
     <saleprice>7690</saleprice>
-    <count>5</count>
+    <count>4</count>
   </offer>
   <offer>
     <code>2037698623455</code>
@@ -6767,7 +6767,7 @@
     <name>Solaray Magnesium Glycinate 350 mg 120 veg caps</name>
     <price>10411</price>
     <saleprice>9890</saleprice>
-    <count>2</count>
+    <count>1</count>
   </offer>
   <offer>
     <code>76280083330</code>
@@ -6996,15 +6996,15 @@
   <offer>
     <code>878941002113</code>
     <name>Trace minerals Trace Mineral Drops 118 ml</name>
-    <price>34306</price>
-    <saleprice>32590</saleprice>
+    <price>34516</price>
+    <saleprice>32790</saleprice>
     <count>0</count>
   </offer>
   <offer>
     <code>23249010180</code>
     <name>SR Collagen Peptides 454 g</name>
-    <price>26095</price>
-    <saleprice>24790</saleprice>
+    <price>26832</price>
+    <saleprice>25490</saleprice>
     <count>1</count>
   </offer>
   <offer>
