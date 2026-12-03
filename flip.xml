@@ -110,7 +110,7 @@
     <name>21st Centry Calcium 1200 mg 90 softgels</name>
     <price>8727</price>
     <saleprice>8290</saleprice>
-    <count>13</count>
+    <count>12</count>
   </offer>
   <offer>
     <code>740985275320</code>
@@ -187,7 +187,7 @@
     <name>21st Century Folic Acid 400 mcg 250 tablets</name>
     <price>3253</price>
     <saleprice>3090</saleprice>
-    <count>26</count>
+    <count>25</count>
   </offer>
   <offer>
     <code>740985226704</code>
@@ -1797,7 +1797,7 @@
     <name>Миноксидил Boosh 2%</name>
     <price>7286</price>
     <saleprice>6921</saleprice>
-    <count>33</count>
+    <count>32</count>
   </offer>
   <offer>
     <code>2000000013725</code>
@@ -1811,7 +1811,7 @@
     <name>Kirkland Minoxidil 5% для мужчин 1 флакон 60 мл</name>
     <price>5618</price>
     <saleprice>5337</saleprice>
-    <count>484</count>
+    <count>482</count>
   </offer>
   <offer>
     <code>2040410020623</code>
@@ -2602,7 +2602,7 @@
     <name>NOW GARLIC OIL 1500mg 100 SGELS</name>
     <price>5253</price>
     <saleprice>4990</saleprice>
-    <count>3</count>
+    <count>1</count>
   </offer>
   <offer>
     <code>733739026767</code>
@@ -3281,7 +3281,7 @@
     <name>Now Liquid Chlorophyll 473 ml</name>
     <price>26460</price>
     <saleprice>13230</saleprice>
-    <count>21</count>
+    <count>20</count>
   </offer>
   <offer>
     <code>733739031754</code>
@@ -4105,8 +4105,8 @@
   <offer>
     <code>76280627541</code>
     <name>Solaray Monolaurin 500 mg 60 vegcaps</name>
-    <price>7464</price>
-    <saleprice>7090</saleprice>
+    <price>8306</price>
+    <saleprice>7890</saleprice>
     <count>0</count>
   </offer>
   <offer>
@@ -4161,36 +4161,36 @@
   <offer>
     <code>33984035218</code>
     <name>Solgar Vitamin E 268mg 400 IU 100 капсул</name>
-    <price>13148</price>
-    <saleprice>12490</saleprice>
-    <count>0</count>
-  </offer>
-  <offer>
-    <code>33984037205</code>
-    <name>Solgar Zinc 50mg 100 таблеток</name>
-    <price>6516</price>
-    <saleprice>6190</saleprice>
-    <count>0</count>
-  </offer>
-  <offer>
-    <code>33984037250</code>
-    <name>Solgar Zinc Picolinate 22mg</name>
-    <price>7043</price>
-    <saleprice>6690</saleprice>
-    <count>0</count>
-  </offer>
-  <offer>
-    <code>33984010499</code>
-    <name>Solgar Ester-C 500 mg vitamin C 250 veg capsules</name>
     <price>28095</price>
     <saleprice>26690</saleprice>
     <count>0</count>
   </offer>
   <offer>
-    <code>33984011625</code>
-    <name>Solgar B-Complex 100 250 veg capsules</name>
+    <code>33984037205</code>
+    <name>Solgar Zinc 50mg 100 таблеток</name>
     <price>40200</price>
     <saleprice>38190</saleprice>
+    <count>0</count>
+  </offer>
+  <offer>
+    <code>33984037250</code>
+    <name>Solgar Zinc Picolinate 22mg</name>
+    <price>21885</price>
+    <saleprice>20790</saleprice>
+    <count>0</count>
+  </offer>
+  <offer>
+    <code>33984010499</code>
+    <name>Solgar Ester-C 500 mg vitamin C 250 veg capsules</name>
+    <price>25464</price>
+    <saleprice>24190</saleprice>
+    <count>0</count>
+  </offer>
+  <offer>
+    <code>33984011625</code>
+    <name>Solgar B-Complex 100 250 veg capsules</name>
+    <price>34727</price>
+    <saleprice>32990</saleprice>
     <count>0</count>
   </offer>
   <offer>
@@ -4210,22 +4210,22 @@
   <offer>
     <code>033984006805</code>
     <name>Solgar Chelated Iron 25 mg 100 tablets</name>
-    <price>7043</price>
-    <saleprice>6690</saleprice>
+    <price>57358</price>
+    <saleprice>54490</saleprice>
     <count>0</count>
   </offer>
   <offer>
     <code>2000000013763</code>
     <name>Solgar Magnesium Citrate 120 tablets</name>
-    <price>17569</price>
-    <saleprice>16690</saleprice>
+    <price>16622</price>
+    <saleprice>15790</saleprice>
     <count>0</count>
   </offer>
   <offer>
     <code>033984547070</code>
     <name>Solgar Curcumin 60 licaps</name>
-    <price>57358</price>
-    <saleprice>54490</saleprice>
+    <price>33148</price>
+    <saleprice>31490</saleprice>
     <count>0</count>
   </offer>
   <offer>
@@ -4245,50 +4245,50 @@
   <offer>
     <code>33984041141</code>
     <name>Solgar Boswellia resin extract 60 veg capsules</name>
-    <price>18832</price>
-    <saleprice>17890</saleprice>
-    <count>0</count>
-  </offer>
-  <offer>
-    <code>33984005204</code>
-    <name>Solgar Calcium Magnesium Zinc 100 tablets</name>
-    <price>8516</price>
-    <saleprice>8090</saleprice>
-    <count>0</count>
-  </offer>
-  <offer>
-    <code>33984595972</code>
-    <name>Solgar Curcumin 30 licaps</name>
-    <price>23990</price>
-    <saleprice>22790</saleprice>
-    <count>0</count>
-  </offer>
-  <offer>
-    <code>33984010574</code>
-    <name>Solgar Evening Primrose Oil 1300 mg 60 softgels</name>
     <price>12095</price>
     <saleprice>11490</saleprice>
     <count>0</count>
   </offer>
   <offer>
+    <code>33984005204</code>
+    <name>Solgar Calcium Magnesium Zinc 100 tablets</name>
+    <price>9885</price>
+    <saleprice>9390</saleprice>
+    <count>0</count>
+  </offer>
+  <offer>
+    <code>33984595972</code>
+    <name>Solgar Curcumin 30 licaps</name>
+    <price>18306</price>
+    <saleprice>17390</saleprice>
+    <count>0</count>
+  </offer>
+  <offer>
+    <code>33984010574</code>
+    <name>Solgar Evening Primrose Oil 1300 mg 60 softgels</name>
+    <price>9885</price>
+    <saleprice>9390</saleprice>
+    <count>0</count>
+  </offer>
+  <offer>
     <code>33984535954</code>
     <name>Solgar Folate 1000 mcg 60 tablets</name>
-    <price>10832</price>
-    <saleprice>10290</saleprice>
+    <price>13990</price>
+    <saleprice>13290</saleprice>
     <count>0</count>
   </offer>
   <offer>
     <code>33984019416</code>
     <name>Solgar Folate 666 400 mcg 100 tablets</name>
-    <price>10411</price>
-    <saleprice>9890</saleprice>
+    <price>44727</price>
+    <saleprice>42490</saleprice>
     <count>0</count>
   </offer>
   <offer>
     <code>033984012493</code>
     <name>Solgar Gentle Iron 25mg 90 veg capsules</name>
-    <price>14724</price>
-    <saleprice>7362</saleprice>
+    <price>7990</price>
+    <saleprice>7590</saleprice>
     <count>11</count>
   </offer>
   <offer>
@@ -4329,15 +4329,15 @@
   <offer>
     <code>21078007791</code>
     <name>Source Naturals Psyllium Husk 340 Grams</name>
-    <price>10411</price>
-    <saleprice>9890</saleprice>
+    <price>9464</price>
+    <saleprice>8990</saleprice>
     <count>0</count>
   </offer>
   <offer>
     <code>21078027577</code>
     <name>Source Naturals Black Seed Oil 120 softgels</name>
-    <price>14622</price>
-    <saleprice>13890</saleprice>
+    <price>8095</price>
+    <saleprice>7690</saleprice>
     <count>0</count>
   </offer>
   <offer>
@@ -4378,8 +4378,8 @@
   <offer>
     <code>021078025894</code>
     <name>Source Naturals DIM, 200 мг таблетки 60 шт</name>
-    <price>9464</price>
-    <saleprice>8990</saleprice>
+    <price>8516</price>
+    <saleprice>8090</saleprice>
     <count>0</count>
   </offer>
   <offer>
@@ -4413,15 +4413,15 @@
   <offer>
     <code>087614142876</code>
     <name>Swanson Ashwagandha extract 450 mg 60 capsules</name>
-    <price>7043</price>
-    <saleprice>6690</saleprice>
+    <price>4306</price>
+    <saleprice>4090</saleprice>
     <count>0</count>
   </offer>
   <offer>
     <code>087614024684</code>
     <name>Swanson Copper 2 mg 60 capsules</name>
-    <price>4516</price>
-    <saleprice>4290</saleprice>
+    <price>17674</price>
+    <saleprice>16790</saleprice>
     <count>0</count>
   </offer>
   <offer>
@@ -4448,8 +4448,8 @@
   <offer>
     <code>087614019833</code>
     <name>Swanson Gymnema Sylvestre Leaf 400 mg 100 capsules</name>
-    <price>7358</price>
-    <saleprice>6990</saleprice>
+    <price>3569</price>
+    <saleprice>3390</saleprice>
     <count>0</count>
   </offer>
   <offer>
@@ -4462,8 +4462,8 @@
   <offer>
     <code>087614111131</code>
     <name>Swanson Zinc Picolinate 22mg 60 caps</name>
-    <price>5494</price>
-    <saleprice>2747</saleprice>
+    <price>3043</price>
+    <saleprice>2890</saleprice>
     <count>79</count>
   </offer>
   <offer>
@@ -4490,8 +4490,8 @@
   <offer>
     <code>087614019574</code>
     <name>Swanson Vitamins Full Spectrum Aswagandha 450 mg 100 veg caps</name>
-    <price>5148</price>
-    <saleprice>4890</saleprice>
+    <price>18727</price>
+    <saleprice>17790</saleprice>
     <count>0</count>
   </offer>
   <offer>
@@ -4504,22 +4504,22 @@
   <offer>
     <code>031315191053</code>
     <name>Thompson Zinc Picolinate 25 мг 60 таблеток</name>
-    <price>14095</price>
-    <saleprice>13390</saleprice>
+    <price>20937</price>
+    <saleprice>19890</saleprice>
     <count>0</count>
   </offer>
   <offer>
     <code>693749500018</code>
     <name>Thorne Vitamin D/K2 30 ml</name>
-    <price>18727</price>
-    <saleprice>17790</saleprice>
+    <price>21569</price>
+    <saleprice>20490</saleprice>
     <count>0</count>
   </offer>
   <offer>
     <code>878941007477</code>
     <name>Trace minerals Biotin+Collagen 75 000 mcg 59 ml</name>
-    <price>12937</price>
-    <saleprice>12290</saleprice>
+    <price>14200</price>
+    <saleprice>13490</saleprice>
     <count>0</count>
   </offer>
   <offer>
@@ -4532,15 +4532,15 @@
   <offer>
     <code>878941006579</code>
     <name>Trace minerals Chlorophyll 100 mg 59 ml</name>
-    <price>21569</price>
-    <saleprice>20490</saleprice>
+    <price>13990</price>
+    <saleprice>13290</saleprice>
     <count>0</count>
   </offer>
   <offer>
     <code>878941003110</code>
     <name>Trace minerals Fulvic Acid 250 mg 59 ml</name>
-    <price>14200</price>
-    <saleprice>13490</saleprice>
+    <price>12200</price>
+    <saleprice>11590</saleprice>
     <count>0</count>
   </offer>
   <offer>
@@ -4553,8 +4553,8 @@
   <offer>
     <code>878941003578</code>
     <name>Trace minerals Ionic Calcium 200 mg 59 ml</name>
-    <price>16727</price>
-    <saleprice>15890</saleprice>
+    <price>15569</price>
+    <saleprice>14790</saleprice>
     <count>2</count>
   </offer>
   <offer>
@@ -4574,29 +4574,29 @@
   <offer>
     <code>878941000171</code>
     <name>Trace minerals Magnesium 400 mg 59 ml</name>
-    <price>10306</price>
-    <saleprice>9790</saleprice>
+    <price>34516</price>
+    <saleprice>32790</saleprice>
     <count>0</count>
   </offer>
   <offer>
     <code>878941000256</code>
     <name>Trace minerals Mega-Mag 400 mg 118 ml</name>
-    <price>15569</price>
-    <saleprice>14790</saleprice>
+    <price>19464</price>
+    <saleprice>18490</saleprice>
     <count>0</count>
   </offer>
   <offer>
     <code>878941000188</code>
     <name>Trace minerals Selenium 300 mcg 59 ml</name>
-    <price>13148</price>
-    <saleprice>12490</saleprice>
+    <price>9990</price>
+    <saleprice>9490</saleprice>
     <count>0</count>
   </offer>
   <offer>
     <code>878941000065</code>
     <name>Trace minerals Trace Mineral Drops 118 ml</name>
-    <price>34516</price>
-    <saleprice>32790</saleprice>
+    <price>11043</price>
+    <saleprice>10490</saleprice>
     <count>0</count>
   </offer>
   <offer>
@@ -4609,22 +4609,22 @@
   <offer>
     <code>899105001711</code>
     <name>YumVs Iron Vitamin C Grape flavor 60 jellies</name>
-    <price>8411</price>
-    <saleprice>7990</saleprice>
+    <price>24516</price>
+    <saleprice>23290</saleprice>
     <count>0</count>
   </offer>
   <offer>
     <code>810048611225</code>
     <name>YumVs Iron Vitamin C Grape flavor 60 Gummies</name>
-    <price>13569</price>
-    <saleprice>12890</saleprice>
+    <price>13043</price>
+    <saleprice>12390</saleprice>
     <count>0</count>
   </offer>
   <offer>
     <code>400000000701</code>
     <name>NUTRAXIN Collagen complex саше (30 шт) 1 упаковка</name>
-    <price>14937</price>
-    <saleprice>14190</saleprice>
+    <price>15674</price>
+    <saleprice>14890</saleprice>
     <count>0</count>
   </offer>
   <offer>
@@ -4658,8 +4658,8 @@
   <offer>
     <code>076791002127</code>
     <name>Hobe Labs Energizer 237 ml</name>
-    <price>16095</price>
-    <saleprice>15290</saleprice>
+    <price>16937</price>
+    <saleprice>16090</saleprice>
     <count>0</count>
   </offer>
   <offer>
@@ -4679,8 +4679,8 @@
   <offer>
     <code>635824000501</code>
     <name>North American Herb Spice Oreganol 60 gelcaps</name>
-    <price>28306</price>
-    <saleprice>26890</saleprice>
+    <price>10095</price>
+    <saleprice>9590</saleprice>
     <count>0</count>
   </offer>
   <offer>
@@ -4700,15 +4700,15 @@
   <offer>
     <code>665553228808</code>
     <name>Allmax Vitaform 60 tablets женские классные витамины</name>
-    <price>12516</price>
-    <saleprice>11890</saleprice>
+    <price>30200</price>
+    <saleprice>28690</saleprice>
     <count>0</count>
   </offer>
   <offer>
     <code>665553202143</code>
     <name>Allmax Vitaform for men 60 tablets мужские классные витамины</name>
-    <price>13043</price>
-    <saleprice>12390</saleprice>
+    <price>19885</price>
+    <saleprice>18890</saleprice>
     <count>0</count>
   </offer>
   <offer>
@@ -4721,22 +4721,22 @@
   <offer>
     <code>49100400372</code>
     <name>Culturelle probiotics Kids 24 packets</name>
-    <price>30200</price>
-    <saleprice>28690</saleprice>
+    <price>21148</price>
+    <saleprice>20090</saleprice>
     <count>0</count>
   </offer>
   <offer>
     <code>640923000253</code>
     <name>Eidon Lonic Minerals Liquid Concentrate 60 ml 30 servings</name>
-    <price>19885</price>
-    <saleprice>18890</saleprice>
+    <price>10306</price>
+    <saleprice>9790</saleprice>
     <count>0</count>
   </offer>
   <offer>
     <code>658010117791</code>
     <name>Garden of Life my kind organics B-12</name>
-    <price>12306</price>
-    <saleprice>11690</saleprice>
+    <price>10937</price>
+    <saleprice>10390</saleprice>
     <count>0</count>
   </offer>
   <offer>
@@ -4749,8 +4749,8 @@
   <offer>
     <code>354973324312</code>
     <name>Hyland's Naturals kids Cold &amp; Cough Daytime natural grape flavor 118 ml</name>
-    <price>10937</price>
-    <saleprice>10390</saleprice>
+    <price>7358</price>
+    <saleprice>6990</saleprice>
     <count>0</count>
   </offer>
   <offer>
@@ -4891,14 +4891,14 @@
     <name>21st Centry Calcium 1200 mg 90 softgels</name>
     <price>8727</price>
     <saleprice>8290</saleprice>
-    <count>13</count>
+    <count>12</count>
   </offer>
   <offer>
     <code>2037719423934</code>
     <name>21st Centry Calcium 1200 mg 90 softgels</name>
     <price>8727</price>
     <saleprice>8290</saleprice>
-    <count>13</count>
+    <count>12</count>
   </offer>
   <offer>
     <code>2037618951071</code>
@@ -4940,7 +4940,7 @@
     <name>21st Century Folic Acid 400 mcg 250 tablets</name>
     <price>3253</price>
     <saleprice>3090</saleprice>
-    <count>26</count>
+    <count>25</count>
   </offer>
   <offer>
     <code>2037534502647</code>
@@ -6368,7 +6368,7 @@
     <name>Now Liquid Chlorophyll 473 ml</name>
     <price>26460</price>
     <saleprice>13230</saleprice>
-    <count>21</count>
+    <count>20</count>
   </offer>
   <offer>
     <code>2037681002380</code>
@@ -6793,15 +6793,15 @@
   <offer>
     <code>033984037205</code>
     <name>Solgar Zinc 50mg 100 таблеток</name>
-    <price>6516</price>
-    <saleprice>6190</saleprice>
+    <price>40200</price>
+    <saleprice>38190</saleprice>
     <count>0</count>
   </offer>
   <offer>
     <code>2037605950412</code>
     <name>Solgar Zinc Picolinate 22mg</name>
-    <price>7043</price>
-    <saleprice>6690</saleprice>
+    <price>21885</price>
+    <saleprice>20790</saleprice>
     <count>0</count>
   </offer>
   <offer>
@@ -6821,15 +6821,15 @@
   <offer>
     <code>033984010574</code>
     <name>Solgar Evening Primrose Oil 1300 mg 60 softgels</name>
-    <price>12095</price>
-    <saleprice>11490</saleprice>
+    <price>9885</price>
+    <saleprice>9390</saleprice>
     <count>0</count>
   </offer>
   <offer>
     <code>033984535954</code>
     <name>Solgar Folate 1000 mcg 60 tablets</name>
-    <price>10832</price>
-    <saleprice>10290</saleprice>
+    <price>13990</price>
+    <saleprice>13290</saleprice>
     <count>0</count>
   </offer>
   <offer>
@@ -6849,8 +6849,8 @@
   <offer>
     <code>021078007791</code>
     <name>Source Naturals Psyllium Husk 340 Grams</name>
-    <price>10411</price>
-    <saleprice>9890</saleprice>
+    <price>9464</price>
+    <saleprice>8990</saleprice>
     <count>0</count>
   </offer>
   <offer>
@@ -6865,20 +6865,20 @@
     <name>Swanson Biotin 10 000 mcg замедленного высвобождения 60 tablets</name>
     <price>6200</price>
     <saleprice>5890</saleprice>
-    <count>2</count>
+    <count>3</count>
   </offer>
   <offer>
     <code>87614142876</code>
     <name>Swanson Ashwagandha extract 450 mg 60 capsules</name>
-    <price>7043</price>
-    <saleprice>6690</saleprice>
+    <price>4306</price>
+    <saleprice>4090</saleprice>
     <count>0</count>
   </offer>
   <offer>
     <code>87614024684</code>
     <name>Swanson Copper 2 mg 60 capsules</name>
-    <price>4516</price>
-    <saleprice>4290</saleprice>
+    <price>17674</price>
+    <saleprice>16790</saleprice>
     <count>0</count>
   </offer>
   <offer>
@@ -6905,8 +6905,8 @@
   <offer>
     <code>2037534332268</code>
     <name>Swanson Zinc Picolinate 22mg 60 caps</name>
-    <price>5494</price>
-    <saleprice>2747</saleprice>
+    <price>3043</price>
+    <saleprice>2890</saleprice>
     <count>79</count>
   </offer>
   <offer>
@@ -6919,15 +6919,15 @@
   <offer>
     <code>2038676901886</code>
     <name>Trace minerals Biotin+Collagen 75 000 mcg 59 ml</name>
-    <price>12937</price>
-    <saleprice>12290</saleprice>
+    <price>14200</price>
+    <saleprice>13490</saleprice>
     <count>0</count>
   </offer>
   <offer>
     <code>2038473167379</code>
     <name>Trace minerals Biotin+Collagen 75 000 mcg 59 ml</name>
-    <price>12937</price>
-    <saleprice>12290</saleprice>
+    <price>14200</price>
+    <saleprice>13490</saleprice>
     <count>0</count>
   </offer>
   <offer>
@@ -6968,43 +6968,43 @@
   <offer>
     <code>2038677257500</code>
     <name>Trace minerals Magnesium 400 mg 59 ml</name>
-    <price>10306</price>
-    <saleprice>9790</saleprice>
+    <price>34516</price>
+    <saleprice>32790</saleprice>
     <count>0</count>
   </offer>
   <offer>
     <code>2038500213512</code>
     <name>Trace minerals Magnesium 400 mg 59 ml</name>
-    <price>10306</price>
-    <saleprice>9790</saleprice>
+    <price>34516</price>
+    <saleprice>32790</saleprice>
     <count>0</count>
   </offer>
   <offer>
     <code>2038532072217</code>
     <name>Trace minerals Mega-Mag 400 mg 118 ml</name>
-    <price>15569</price>
-    <saleprice>14790</saleprice>
+    <price>19464</price>
+    <saleprice>18490</saleprice>
     <count>0</count>
   </offer>
   <offer>
     <code>2037542801039</code>
     <name>Trace minerals Selenium 300 mcg 59 ml</name>
-    <price>13148</price>
-    <saleprice>12490</saleprice>
+    <price>9990</price>
+    <saleprice>9490</saleprice>
     <count>0</count>
   </offer>
   <offer>
     <code>2038494738220</code>
     <name>Trace minerals Selenium 300 mcg 59 ml</name>
-    <price>13148</price>
-    <saleprice>12490</saleprice>
+    <price>9990</price>
+    <saleprice>9490</saleprice>
     <count>0</count>
   </offer>
   <offer>
     <code>878941002113</code>
     <name>Trace minerals Trace Mineral Drops 118 ml</name>
-    <price>34516</price>
-    <saleprice>32790</saleprice>
+    <price>11043</price>
+    <saleprice>10490</saleprice>
     <count>0</count>
   </offer>
   <offer>
