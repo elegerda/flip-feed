@@ -54,7 +54,7 @@
     <name>21st Century B-6 100 mg 110 tablets</name>
     <price>3885</price>
     <saleprice>3690</saleprice>
-    <count>3</count>
+    <count>5</count>
   </offer>
   <offer>
     <code>740985223093</code>
@@ -152,7 +152,7 @@
     <name>21st Century Calcium Magnesium Zinc + D3 90 таблеток</name>
     <price>4200</price>
     <saleprice>3990</saleprice>
-    <count>351</count>
+    <count>349</count>
   </offer>
   <offer>
     <code>740985213681</code>
@@ -1258,7 +1258,7 @@
     <name>Enzymedica DIgest Basic 30 capsules</name>
     <price>5358</price>
     <saleprice>5090</saleprice>
-    <count>22</count>
+    <count>21</count>
   </offer>
   <offer>
     <code>076630169868</code>
@@ -1643,14 +1643,14 @@
     <name>Life Extension Zinc Caps 50 mg 90 veg capsules</name>
     <price>4727</price>
     <saleprice>4490</saleprice>
-    <count>7</count>
+    <count>6</count>
   </offer>
   <offer>
     <code>645951915470</code>
     <name>Life Flo Iodine 59 ml unflavored</name>
     <price>5043</price>
     <saleprice>4790</saleprice>
-    <count>25</count>
+    <count>23</count>
   </offer>
   <offer>
     <code>645951282213</code>
@@ -2511,7 +2511,7 @@
     <name>NOW MELATONIN 3mg 90 LOZ</name>
     <price>4937</price>
     <saleprice>4690</saleprice>
-    <count>71</count>
+    <count>70</count>
   </offer>
   <offer>
     <code>733739046062</code>
@@ -3211,7 +3211,7 @@
     <name>Now L-Cysteine 500 mg 100 tablets</name>
     <price>9674</price>
     <saleprice>9190</saleprice>
-    <count>8</count>
+    <count>7</count>
   </offer>
   <offer>
     <code>733739001658</code>
@@ -4912,7 +4912,7 @@
     <name>21st Century Calcium Magnesium Zinc + D3 90 таблеток</name>
     <price>4200</price>
     <saleprice>3990</saleprice>
-    <count>351</count>
+    <count>349</count>
   </offer>
   <offer>
     <code>2037453735904</code>
@@ -5738,21 +5738,21 @@
     <name>Life Flo Iodine 59 ml unflavored</name>
     <price>5043</price>
     <saleprice>4790</saleprice>
-    <count>25</count>
+    <count>23</count>
   </offer>
   <offer>
     <code>2036974126956</code>
     <name>Life Flo Iodine 59 ml unflavored</name>
     <price>5043</price>
     <saleprice>4790</saleprice>
-    <count>25</count>
+    <count>23</count>
   </offer>
   <offer>
     <code>2037454188655</code>
     <name>Life Flo Iodine 59 ml unflavored</name>
     <price>5043</price>
     <saleprice>4790</saleprice>
-    <count>25</count>
+    <count>23</count>
   </offer>
   <offer>
     <code>2041517553212</code>
