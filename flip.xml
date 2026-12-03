@@ -75,7 +75,7 @@
     <name>21st Century B-complex plus vitamin C 100 tablets</name>
     <price>5148</price>
     <saleprice>4890</saleprice>
-    <count>1</count>
+    <count>0</count>
   </offer>
   <offer>
     <code>740985275047</code>
@@ -152,7 +152,7 @@
     <name>21st Century Calcium Magnesium Zinc + D3 90 таблеток</name>
     <price>4200</price>
     <saleprice>3990</saleprice>
-    <count>347</count>
+    <count>343</count>
   </offer>
   <offer>
     <code>740985213681</code>
@@ -299,7 +299,7 @@
     <name>21st Century Resveratrol Red Wine Extract 90 capsules</name>
     <price>10968</price>
     <saleprice>5484</saleprice>
-    <count>11</count>
+    <count>10</count>
   </offer>
   <offer>
     <code>740985275405</code>
@@ -866,7 +866,7 @@
     <name>California Gold Nutrition Vitamin D-3 5000 IU 90 капсул</name>
     <price>4200</price>
     <saleprice>3990</saleprice>
-    <count>23</count>
+    <count>22</count>
   </offer>
   <offer>
     <code>898220008711</code>
@@ -964,7 +964,7 @@
     <name>Carlson kids Iron 15 mg 60 tablets</name>
     <price>5464</price>
     <saleprice>5190</saleprice>
-    <count>2</count>
+    <count>1</count>
   </offer>
   <offer>
     <code>088395015267</code>
@@ -1209,14 +1209,14 @@
     <name>Doctor's Best High Absorption Magnesium 200mg,240 tabletes</name>
     <price>16622</price>
     <saleprice>15790</saleprice>
-    <count>41</count>
+    <count>40</count>
   </offer>
   <offer>
     <code>753950000254</code>
     <name>Doctor's Best Magnesium 200mg, 120 tabletes</name>
     <price>8622</price>
     <saleprice>8190</saleprice>
-    <count>103</count>
+    <count>102</count>
   </offer>
   <offer>
     <code>753950002791</code>
@@ -1328,7 +1328,7 @@
     <name>Futurebiotics Vitamin K2 + D3, 120 капсул</name>
     <price>9253</price>
     <saleprice>8790</saleprice>
-    <count>4</count>
+    <count>2</count>
   </offer>
   <offer>
     <code>049479207268</code>
@@ -1699,7 +1699,7 @@
     <name>Life Tree Slim - комплекс для снижения веса</name>
     <price>19904</price>
     <saleprice>18908</saleprice>
-    <count>20</count>
+    <count>19</count>
   </offer>
   <offer>
     <code>400000000183</code>
@@ -1713,7 +1713,7 @@
     <name>Life Tree Fat Burning Complex premium 60 tablets</name>
     <price>9200</price>
     <saleprice>4600</saleprice>
-    <count>20</count>
+    <count>19</count>
   </offer>
   <offer>
     <code>400000000220</code>
@@ -1797,21 +1797,21 @@
     <name>Миноксидил Boosh 2%</name>
     <price>7286</price>
     <saleprice>6921</saleprice>
-    <count>32</count>
+    <count>31</count>
   </offer>
   <offer>
     <code>2000000013725</code>
     <name>Миноксидил Boosh 5%</name>
     <price>7872</price>
     <saleprice>7478</saleprice>
-    <count>7</count>
+    <count>6</count>
   </offer>
   <offer>
     <code>400000000527</code>
     <name>Kirkland Minoxidil 5% для мужчин 1 флакон 60 мл</name>
     <price>5618</price>
     <saleprice>5337</saleprice>
-    <count>480</count>
+    <count>479</count>
   </offer>
   <offer>
     <code>2040410020623</code>
@@ -3799,7 +3799,7 @@
     <name>NOW Vitamin D-3 1000 IU 360 капсул</name>
     <price>7674</price>
     <saleprice>7290</saleprice>
-    <count>13</count>
+    <count>12</count>
   </offer>
   <offer>
     <code>733739003768</code>
@@ -3981,7 +3981,7 @@
     <name>Nutricost Tudca Capsules 250 MG 60 CAPS</name>
     <price>22622</price>
     <saleprice>21490</saleprice>
-    <count>6</count>
+    <count>5</count>
   </offer>
   <offer>
     <code>810139571865</code>
@@ -4100,7 +4100,7 @@
     <name>Solaray Magnesium Glycinate 350 mg 120 veg caps</name>
     <price>10306</price>
     <saleprice>9790</saleprice>
-    <count>24</count>
+    <count>23</count>
   </offer>
   <offer>
     <code>76280627541</code>
@@ -4352,7 +4352,7 @@
     <name>Source Naturals Source Naturals, Берберин, 500 мг, 30 вегетарианских капсул капсулы 30 шт</name>
     <price>8306</price>
     <saleprice>7890</saleprice>
-    <count>2</count>
+    <count>1</count>
   </offer>
   <offer>
     <code>021078028918</code>
@@ -4912,7 +4912,7 @@
     <name>21st Century Calcium Magnesium Zinc + D3 90 таблеток</name>
     <price>4200</price>
     <saleprice>3990</saleprice>
-    <count>347</count>
+    <count>343</count>
   </offer>
   <offer>
     <code>2037453735904</code>
@@ -5052,21 +5052,21 @@
     <name>21st Century Resveratrol Red Wine Extract 90 capsules</name>
     <price>10968</price>
     <saleprice>5484</saleprice>
-    <count>11</count>
+    <count>10</count>
   </offer>
   <offer>
     <code>2041099034697</code>
     <name>21st Century Resveratrol Red Wine Extract 90 capsules</name>
     <price>10968</price>
     <saleprice>5484</saleprice>
-    <count>11</count>
+    <count>10</count>
   </offer>
   <offer>
     <code>2037697554040</code>
     <name>21st Century Resveratrol Red Wine Extract 90 capsules</name>
     <price>10968</price>
     <saleprice>5484</saleprice>
-    <count>11</count>
+    <count>10</count>
   </offer>
   <offer>
     <code>2037602054801</code>
@@ -5311,7 +5311,7 @@
     <name>California Gold Nutrition Vitamin D-3 5000 IU 90 капсул</name>
     <price>4200</price>
     <saleprice>3990</saleprice>
-    <count>23</count>
+    <count>22</count>
   </offer>
   <offer>
     <code>2036749693355</code>
@@ -5535,21 +5535,21 @@
     <name>Doctor's Best High Absorption Magnesium 200mg,240 tabletes</name>
     <price>16622</price>
     <saleprice>15790</saleprice>
-    <count>41</count>
+    <count>40</count>
   </offer>
   <offer>
     <code>2039133368853</code>
     <name>Doctor's Best Magnesium 200mg, 120 tabletes</name>
     <price>8622</price>
     <saleprice>8190</saleprice>
-    <count>103</count>
+    <count>102</count>
   </offer>
   <offer>
     <code>2040530061254</code>
     <name>Doctor's Best Magnesium 200mg, 120 tabletes</name>
     <price>8622</price>
     <saleprice>8190</saleprice>
-    <count>103</count>
+    <count>102</count>
   </offer>
   <offer>
     <code>2037606156723</code>
@@ -5822,7 +5822,7 @@
     <name>Life Tree Fat Burning Complex premium 60 tablets</name>
     <price>9200</price>
     <saleprice>4600</saleprice>
-    <count>20</count>
+    <count>19</count>
   </offer>
   <offer>
     <code>2043411851784</code>
@@ -6781,7 +6781,7 @@
     <name>Solaray Magnesium Glycinate 350 mg 120 veg caps</name>
     <price>10306</price>
     <saleprice>9790</saleprice>
-    <count>24</count>
+    <count>23</count>
   </offer>
   <offer>
     <code>76280083330</code>
