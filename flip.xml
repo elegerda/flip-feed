@@ -145,14 +145,14 @@
     <name>21st Century Calcium Citrate + D3 75 tabletes</name>
     <price>4622</price>
     <saleprice>4390</saleprice>
-    <count>9</count>
+    <count>8</count>
   </offer>
   <offer>
     <code>740985222638</code>
     <name>21st Century Calcium Magnesium Zinc + D3 90 таблеток</name>
     <price>4200</price>
     <saleprice>3990</saleprice>
-    <count>353</count>
+    <count>352</count>
   </offer>
   <offer>
     <code>740985213681</code>
@@ -369,7 +369,7 @@
     <name>21st Century Vitamin C 1000 мг 60 таблеток</name>
     <price>3464</price>
     <saleprice>3290</saleprice>
-    <count>1</count>
+    <count>0</count>
   </offer>
   <offer>
     <code>740985280300</code>
@@ -1118,7 +1118,7 @@
     <name>Doctor's Best Magnesium 105 mg 120 veg caps</name>
     <price>9569</price>
     <saleprice>9090</saleprice>
-    <count>23</count>
+    <count>22</count>
   </offer>
   <offer>
     <code>753950005174</code>
@@ -1531,7 +1531,7 @@
     <name>Life Extension B-complex 60 veg capsules</name>
     <price>6727</price>
     <saleprice>6390</saleprice>
-    <count>19</count>
+    <count>18</count>
   </offer>
   <offer>
     <code>737870146865</code>
@@ -1552,7 +1552,7 @@
     <name>Life Extention Glutathione Cysteine 100 caps</name>
     <price>13043</price>
     <saleprice>12390</saleprice>
-    <count>4</count>
+    <count>3</count>
   </offer>
   <offer>
     <code>737870145912</code>
@@ -2476,7 +2476,7 @@
     <name>NOW SELENIUM 200mcg 90 VCAPS</name>
     <price>5253</price>
     <saleprice>4990</saleprice>
-    <count>72</count>
+    <count>71</count>
   </offer>
   <offer>
     <code>733739031372</code>
@@ -2861,7 +2861,7 @@
     <name>Now C-1000 100 tablets</name>
     <price>6937</price>
     <saleprice>6590</saleprice>
-    <count>26</count>
+    <count>25</count>
   </offer>
   <offer>
     <code>733739006905</code>
@@ -3869,7 +3869,7 @@
     <name>Now Liquid Vitamin 400IU D-3 59 ml</name>
     <price>5253</price>
     <saleprice>4990</saleprice>
-    <count>29</count>
+    <count>28</count>
   </offer>
   <offer>
     <code>733739003799</code>
@@ -4912,7 +4912,7 @@
     <name>21st Century Calcium Magnesium Zinc + D3 90 таблеток</name>
     <price>4200</price>
     <saleprice>3990</saleprice>
-    <count>353</count>
+    <count>352</count>
   </offer>
   <offer>
     <code>2037453735904</code>
@@ -5682,7 +5682,7 @@
     <name>Life Extension B-complex 60 veg capsules</name>
     <price>6727</price>
     <saleprice>6390</saleprice>
-    <count>19</count>
+    <count>18</count>
   </offer>
   <offer>
     <code>2039133654130</code>
@@ -6277,7 +6277,7 @@
     <name>Now C-1000 100 tablets</name>
     <price>6937</price>
     <saleprice>6590</saleprice>
-    <count>26</count>
+    <count>25</count>
   </offer>
   <offer>
     <code>2037712281296</code>
