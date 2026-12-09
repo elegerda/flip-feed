@@ -68,7 +68,7 @@
     <name>21st Century B-12 110 таблеток 1000mcg</name>
     <price>9742</price>
     <saleprice>4871</saleprice>
-    <count>22</count>
+    <count>21</count>
   </offer>
   <offer>
     <code>740985226681</code>
@@ -152,7 +152,7 @@
     <name>21st Century Calcium Magnesium Zinc + D3 90 таблеток</name>
     <price>3779</price>
     <saleprice>3590</saleprice>
-    <count>232</count>
+    <count>225</count>
   </offer>
   <offer>
     <code>740985213681</code>
@@ -201,7 +201,7 @@
     <name>21st Century Magnesium 250mg 110 tablets</name>
     <price>2622</price>
     <saleprice>2490</saleprice>
-    <count>29</count>
+    <count>28</count>
   </offer>
   <offer>
     <code>740985212400</code>
@@ -362,7 +362,7 @@
     <name>21st Century Vitamin C 1000 мг 110 таблеток</name>
     <price>12278</price>
     <saleprice>6139</saleprice>
-    <count>1</count>
+    <count>0</count>
   </offer>
   <offer>
     <code>740985280133</code>
@@ -1027,7 +1027,7 @@
     <name>ChildLife Echinacea 30 мл</name>
     <price>14952</price>
     <saleprice>7476</saleprice>
-    <count>10</count>
+    <count>9</count>
   </offer>
   <offer>
     <code>608274140004</code>
@@ -1216,7 +1216,7 @@
     <name>Doctor's Best Magnesium 200mg, 120 tabletes</name>
     <price>15818</price>
     <saleprice>7909</saleprice>
-    <count>89</count>
+    <count>87</count>
   </offer>
   <offer>
     <code>753950002791</code>
@@ -1811,7 +1811,7 @@
     <name>Kirkland Minoxidil 5% для мужчин 1 флакон 60 мл</name>
     <price>5630</price>
     <saleprice>5348</saleprice>
-    <count>425</count>
+    <count>424</count>
   </offer>
   <offer>
     <code>2040410020623</code>
@@ -2574,7 +2574,7 @@
     <name>NOW VIT D-3 5,000 IU 30 SGELS</name>
     <price>2832</price>
     <saleprice>2690</saleprice>
-    <count>56</count>
+    <count>55</count>
   </offer>
   <offer>
     <code>733739047045</code>
@@ -3337,7 +3337,7 @@
     <name>Now Magnesium Calcium 100 таблеток</name>
     <price>16438</price>
     <saleprice>8219</saleprice>
-    <count>2</count>
+    <count>1</count>
   </offer>
   <offer>
     <code>733739012784</code>
@@ -4877,14 +4877,14 @@
     <name>21st Century B-12 110 таблеток 1000mcg</name>
     <price>9742</price>
     <saleprice>4871</saleprice>
-    <count>22</count>
+    <count>21</count>
   </offer>
   <offer>
     <code>2037639918022</code>
     <name>21st Century B-12 110 таблеток 1000mcg</name>
     <price>9742</price>
     <saleprice>4871</saleprice>
-    <count>22</count>
+    <count>21</count>
   </offer>
   <offer>
     <code>2037534395744</code>
@@ -4926,7 +4926,7 @@
     <name>21st Century Calcium Magnesium Zinc + D3 90 таблеток</name>
     <price>3779</price>
     <saleprice>3590</saleprice>
-    <count>232</count>
+    <count>225</count>
   </offer>
   <offer>
     <code>2037453735904</code>
@@ -4961,14 +4961,14 @@
     <name>21st Century Magnesium 250mg 110 tablets</name>
     <price>2622</price>
     <saleprice>2490</saleprice>
-    <count>29</count>
+    <count>28</count>
   </offer>
   <offer>
     <code>2057879124663</code>
     <name>21st Century Magnesium 250mg 110 tablets</name>
     <price>2622</price>
     <saleprice>2490</saleprice>
-    <count>29</count>
+    <count>28</count>
   </offer>
   <offer>
     <code>2039617002969</code>
@@ -5129,14 +5129,14 @@
     <name>21st Century Vitamin C 1000 мг 110 таблеток</name>
     <price>12278</price>
     <saleprice>6139</saleprice>
-    <count>1</count>
+    <count>0</count>
   </offer>
   <offer>
     <code>2037602165392</code>
     <name>21st Century Vitamin C 1000 мг 110 таблеток</name>
     <price>12278</price>
     <saleprice>6139</saleprice>
-    <count>1</count>
+    <count>0</count>
   </offer>
   <offer>
     <code>2037602959625</code>
@@ -5416,21 +5416,21 @@
     <name>ChildLife Echinacea 30 мл</name>
     <price>14952</price>
     <saleprice>7476</saleprice>
-    <count>10</count>
+    <count>9</count>
   </offer>
   <offer>
     <code>2037694316900</code>
     <name>ChildLife Echinacea 30 мл</name>
     <price>14952</price>
     <saleprice>7476</saleprice>
-    <count>10</count>
+    <count>9</count>
   </offer>
   <offer>
     <code>2040549268989</code>
     <name>ChildLife Echinacea 30 мл</name>
     <price>14952</price>
     <saleprice>7476</saleprice>
-    <count>10</count>
+    <count>9</count>
   </offer>
   <offer>
     <code>2037621385788</code>
@@ -5556,14 +5556,14 @@
     <name>Doctor's Best Magnesium 200mg, 120 tabletes</name>
     <price>15818</price>
     <saleprice>7909</saleprice>
-    <count>89</count>
+    <count>87</count>
   </offer>
   <offer>
     <code>2040530061254</code>
     <name>Doctor's Best Magnesium 200mg, 120 tabletes</name>
     <price>15818</price>
     <saleprice>7909</saleprice>
-    <count>89</count>
+    <count>87</count>
   </offer>
   <offer>
     <code>2037606156723</code>
