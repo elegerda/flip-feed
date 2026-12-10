@@ -66,16 +66,16 @@
   <offer>
     <code>740985211045</code>
     <name>21st Century B-12 110 таблеток 1000mcg</name>
-    <price>9742</price>
-    <saleprice>4871</saleprice>
+    <price>9752</price>
+    <saleprice>4876</saleprice>
     <count>21</count>
   </offer>
   <offer>
     <code>740985226681</code>
     <name>21st Century B-complex plus vitamin C 100 tablets</name>
-    <price>5148</price>
-    <saleprice>4890</saleprice>
-    <count>0</count>
+    <price>5253</price>
+    <saleprice>4990</saleprice>
+    <count>4</count>
   </offer>
   <offer>
     <code>740985275047</code>
@@ -108,8 +108,8 @@
   <offer>
     <code>740985226537</code>
     <name>21st Centry Calcium 1200 mg 90 softgels</name>
-    <price>13804</price>
-    <saleprice>6902</saleprice>
+    <price>13810</price>
+    <saleprice>6905</saleprice>
     <count>9</count>
   </offer>
   <offer>
@@ -150,9 +150,9 @@
   <offer>
     <code>740985222638</code>
     <name>21st Century Calcium Magnesium Zinc + D3 90 таблеток</name>
-    <price>3885</price>
-    <saleprice>3690</saleprice>
-    <count>204</count>
+    <price>3674</price>
+    <saleprice>3490</saleprice>
+    <count>201</count>
   </offer>
   <offer>
     <code>740985213681</code>
@@ -187,7 +187,7 @@
     <name>21st Century Folic Acid 400 mcg 250 tablets</name>
     <price>3253</price>
     <saleprice>3090</saleprice>
-    <count>46</count>
+    <count>57</count>
   </offer>
   <offer>
     <code>740985226704</code>
@@ -208,14 +208,14 @@
     <name>21st Century Melatonin 3 mg 90 tablets</name>
     <price>3885</price>
     <saleprice>3690</saleprice>
-    <count>22</count>
+    <count>21</count>
   </offer>
   <offer>
     <code>740985226735</code>
     <name>21st Century Multivitamin Sentry Supplement 120 Tablets men</name>
     <price>7885</price>
     <saleprice>7490</saleprice>
-    <count>4</count>
+    <count>13</count>
   </offer>
   <offer>
     <code>740985226759</code>
@@ -236,21 +236,21 @@
     <name>21st Century Mega Multi для женщин 90 таблеток</name>
     <price>16420</price>
     <saleprice>8210</saleprice>
-    <count>17</count>
+    <count>16</count>
   </offer>
   <offer>
     <code>740985226582</code>
     <name>21st Century Mega Multi для мужчин 90 таблеток</name>
     <price>9464</price>
     <saleprice>8990</saleprice>
-    <count>29</count>
+    <count>27</count>
   </offer>
   <offer>
     <code>740985273050</code>
     <name>21st Century One Daily Men's 100 таблеток</name>
     <price>4727</price>
     <saleprice>4490</saleprice>
-    <count>23</count>
+    <count>29</count>
   </offer>
   <offer>
     <code>740985273067</code>
@@ -264,7 +264,7 @@
     <name>21st Century One Daily Women's 100 таблеток</name>
     <price>4516</price>
     <saleprice>4290</saleprice>
-    <count>16</count>
+    <count>20</count>
   </offer>
   <offer>
     <code>740985273098</code>
@@ -304,15 +304,15 @@
   <offer>
     <code>740985275405</code>
     <name>21st Century Senior Men 50+ 100 таблеток</name>
-    <price>10516</price>
-    <saleprice>9990</saleprice>
+    <price>10411</price>
+    <saleprice>9890</saleprice>
     <count>9</count>
   </offer>
   <offer>
     <code>740985223901</code>
     <name>21st Century Senior Adult 50+ 125 tablets</name>
-    <price>10572</price>
-    <saleprice>5286</saleprice>
+    <price>6516</price>
+    <saleprice>6190</saleprice>
     <count>3</count>
   </offer>
   <offer>
@@ -346,8 +346,8 @@
   <offer>
     <code>740985224243</code>
     <name>21st Century Super Collagen Plus Vitamin C 180 таблеток</name>
-    <price>16200</price>
-    <saleprice>15390</saleprice>
+    <price>16095</price>
+    <saleprice>15290</saleprice>
     <count>2</count>
   </offer>
   <offer>
@@ -362,14 +362,14 @@
     <name>21st Century Vitamin C 1000 мг 110 таблеток</name>
     <price>7358</price>
     <saleprice>6990</saleprice>
-    <count>1</count>
+    <count>2</count>
   </offer>
   <offer>
     <code>740985280133</code>
     <name>21st Century Vitamin C 1000 мг 60 таблеток</name>
     <price>3464</price>
     <saleprice>3290</saleprice>
-    <count>6</count>
+    <count>5</count>
   </offer>
   <offer>
     <code>740985280300</code>
@@ -381,8 +381,8 @@
   <offer>
     <code>740985272923</code>
     <name>21st Century Vitamin D-3 25 mcg 1000 300 tablets</name>
-    <price>12274</price>
-    <saleprice>6137</saleprice>
+    <price>7990</price>
+    <saleprice>7590</saleprice>
     <count>6</count>
   </offer>
   <offer>
@@ -402,8 +402,8 @@
   <offer>
     <code>740985212455</code>
     <name>21st Century Vitamin E 400IU 180 mg 110 softgels</name>
-    <price>10902</price>
-    <saleprice>5451</saleprice>
+    <price>10852</price>
+    <saleprice>5426</saleprice>
     <count>59</count>
   </offer>
   <offer>
@@ -507,8 +507,8 @@
   <offer>
     <code>743715003682</code>
     <name>Bluebonnet Vitamin D-3 5000 iu 125 mcg 60 veg capsules</name>
-    <price>14546</price>
-    <saleprice>7273</saleprice>
+    <price>14552</price>
+    <saleprice>7276</saleprice>
     <count>2</count>
   </offer>
   <offer>
@@ -542,8 +542,8 @@
   <offer>
     <code>898220019694</code>
     <name>California Gold Nutrition Magnesium Chelate 270 tabletes</name>
-    <price>12411</price>
-    <saleprice>11790</saleprice>
+    <price>12306</price>
+    <saleprice>11690</saleprice>
     <count>2</count>
   </offer>
   <offer>
@@ -619,15 +619,15 @@
   <offer>
     <code>898220018635</code>
     <name>Callifornia Gold Nutrition Collagen Peptides без витамина С 200gr</name>
-    <price>11253</price>
-    <saleprice>10690</saleprice>
+    <price>19728</price>
+    <saleprice>9864</saleprice>
     <count>1</count>
   </offer>
   <offer>
     <code>898220021017</code>
     <name>Callifornia Gold Nutrition Collagen UP Peptides Hyaluronic Acid +Vitamin C С 1 kg</name>
-    <price>76622</price>
-    <saleprice>72790</saleprice>
+    <price>76516</price>
+    <saleprice>72690</saleprice>
     <count>3</count>
   </offer>
   <offer>
@@ -668,15 +668,15 @@
   <offer>
     <code>898220009312</code>
     <name>California Gold Nutrition Gold C Vitamin C 1000 мг 60 капсул</name>
-    <price>7792</price>
-    <saleprice>3896</saleprice>
+    <price>7364</price>
+    <saleprice>3682</saleprice>
     <count>112</count>
   </offer>
   <offer>
     <code>898220009343</code>
     <name>California Gold Nutrition Gold C Vitamin C 500 мг 240 капсул</name>
-    <price>9885</price>
-    <saleprice>9390</saleprice>
+    <price>9779</price>
+    <saleprice>9290</saleprice>
     <count>1</count>
   </offer>
   <offer>
@@ -691,7 +691,7 @@
     <name>California Gold Nutrition Iron 36 мг 90 капсул</name>
     <price>5464</price>
     <saleprice>5190</saleprice>
-    <count>5</count>
+    <count>6</count>
   </offer>
   <offer>
     <code>898220021161</code>
@@ -726,14 +726,14 @@
     <name>California Gold Nutrition L-Theanine 100 mg 30 veg capsules</name>
     <price>3885</price>
     <saleprice>3690</saleprice>
-    <count>10</count>
+    <count>18</count>
   </offer>
   <offer>
     <code>898220012428</code>
     <name>California Gold Nutrition L-Theanine 200 mg 60 vegcapsules</name>
     <price>13358</price>
     <saleprice>6679</saleprice>
-    <count>33</count>
+    <count>32</count>
   </offer>
   <offer>
     <code>898220009657</code>
@@ -747,7 +747,7 @@
     <name>California Gold Nutrition Lutein with zeaxanthin 10 mg 120 softgels</name>
     <price>13464</price>
     <saleprice>12790</saleprice>
-    <count>6</count>
+    <count>8</count>
   </offer>
   <offer>
     <code>898220014088</code>
@@ -761,7 +761,7 @@
     <name>California Gold Nutrition Magnesium Bisglycinate 200 mg 60 veggie caps</name>
     <price>11684</price>
     <saleprice>5842</saleprice>
-    <count>38</count>
+    <count>37</count>
   </offer>
   <offer>
     <code>898220019021</code>
@@ -796,7 +796,7 @@
     <name>California Gold Nutrition PQQ 20 mg 30 veg softgels</name>
     <price>8200</price>
     <saleprice>7790</saleprice>
-    <count>6</count>
+    <count>8</count>
   </offer>
   <offer>
     <code>898220013364</code>
@@ -927,8 +927,8 @@
   <offer>
     <code>088395055720</code>
     <name>Carlson Chelated Iron 27 mg, 250 tablets</name>
-    <price>15674</price>
-    <saleprice>14890</saleprice>
+    <price>15569</price>
+    <saleprice>14790</saleprice>
     <count>5</count>
   </offer>
   <offer>
@@ -957,20 +957,20 @@
     <name>Carlson kids Iron 15 mg 30 tablets</name>
     <price>3253</price>
     <saleprice>3090</saleprice>
-    <count>0</count>
+    <count>10</count>
   </offer>
   <offer>
     <code>088395559402</code>
     <name>Carlson kids Iron 15 mg 60 tablets</name>
     <price>5464</price>
     <saleprice>5190</saleprice>
-    <count>2</count>
+    <count>4</count>
   </offer>
   <offer>
     <code>088395015267</code>
     <name>Carlson Super Omega-3 1200 mg 180softgels</name>
-    <price>31569</price>
-    <saleprice>29990</saleprice>
+    <price>31253</price>
+    <saleprice>29690</saleprice>
     <count>2</count>
   </offer>
   <offer>
@@ -1025,9 +1025,9 @@
   <offer>
     <code>608274101005</code>
     <name>ChildLife Echinacea 30 мл</name>
-    <price>14960</price>
-    <saleprice>7480</saleprice>
-    <count>7</count>
+    <price>14938</price>
+    <saleprice>7469</saleprice>
+    <count>6</count>
   </offer>
   <offer>
     <code>608274140004</code>
@@ -1109,8 +1109,8 @@
   <offer>
     <code>753950005013</code>
     <name>Doctor’s Best Fully Active B Complex, 60 капсул</name>
-    <price>18832</price>
-    <saleprice>17890</saleprice>
+    <price>18727</price>
+    <saleprice>17790</saleprice>
     <count>3</count>
   </offer>
   <offer>
@@ -1118,7 +1118,7 @@
     <name>Doctor's Best Magnesium 105 mg 120 veg caps</name>
     <price>9569</price>
     <saleprice>9090</saleprice>
-    <count>38</count>
+    <count>46</count>
   </offer>
   <offer>
     <code>753950005174</code>
@@ -1139,7 +1139,7 @@
     <name>Doctor's Best High Absorption CoQ10 100 mg 60 softgels</name>
     <price>9043</price>
     <saleprice>8590</saleprice>
-    <count>6</count>
+    <count>3</count>
   </offer>
   <offer>
     <code>753950001046</code>
@@ -1179,8 +1179,8 @@
   <offer>
     <code>753950000698</code>
     <name>Doctors Best CoQ10 with BioPerine 100 mg 60 veg caps</name>
-    <price>9885</price>
-    <saleprice>9390</saleprice>
+    <price>9779</price>
+    <saleprice>9290</saleprice>
     <count>9</count>
   </offer>
   <offer>
@@ -1216,7 +1216,7 @@
     <name>Doctor's Best Magnesium 200mg, 120 tabletes</name>
     <price>15818</price>
     <saleprice>7909</saleprice>
-    <count>85</count>
+    <count>83</count>
   </offer>
   <offer>
     <code>753950002791</code>
@@ -1235,9 +1235,9 @@
   <offer>
     <code>753950002180</code>
     <name>Doctor's Best Vitamin D3 5.000 iu 180 softgels</name>
-    <price>9312</price>
-    <saleprice>4656</saleprice>
-    <count>191</count>
+    <price>9036</price>
+    <saleprice>4518</saleprice>
+    <count>188</count>
   </offer>
   <offer>
     <code>670480981207</code>
@@ -1335,7 +1335,7 @@
     <name>Futurebiotics M.V. Teen 90 capsules</name>
     <price>4727</price>
     <saleprice>4490</saleprice>
-    <count>15</count>
+    <count>14</count>
   </offer>
   <offer>
     <code>790011180166</code>
@@ -1354,8 +1354,8 @@
   <offer>
     <code>790011180180</code>
     <name>Jarrow Formulas B-12 Methyl Folate 1000mg 100 chewables</name>
-    <price>9464</price>
-    <saleprice>8990</saleprice>
+    <price>9253</price>
+    <saleprice>8790</saleprice>
     <count>40</count>
   </offer>
   <offer>
@@ -1377,7 +1377,7 @@
     <name>Jarrow Formulas Метилфолат 400 мкг 60 капсул</name>
     <price>4411</price>
     <saleprice>4190</saleprice>
-    <count>231</count>
+    <count>230</count>
   </offer>
   <offer>
     <code>790011030041</code>
@@ -1480,15 +1480,15 @@
   <offer>
     <code>737870132899</code>
     <name>Life Extension Only Trace Minerals 90 veg caps</name>
-    <price>7464</price>
-    <saleprice>7090</saleprice>
+    <price>7358</price>
+    <saleprice>6990</saleprice>
     <count>3</count>
   </offer>
   <offer>
     <code>737870454106</code>
     <name>Life Extension БАД DHEA, 15 mg 100 капсул</name>
-    <price>7464</price>
-    <saleprice>7090</saleprice>
+    <price>7358</price>
+    <saleprice>6990</saleprice>
     <count>6</count>
   </offer>
   <offer>
@@ -1496,13 +1496,13 @@
     <name>Life Extension Melatonin 3 mg 60 veg caps</name>
     <price>4727</price>
     <saleprice>4490</saleprice>
-    <count>8</count>
+    <count>10</count>
   </offer>
   <offer>
     <code>737870193715</code>
     <name>Life Extension Mega EPA/DHA 120 капсул</name>
-    <price>16622</price>
-    <saleprice>15790</saleprice>
+    <price>16516</price>
+    <saleprice>15690</saleprice>
     <count>2</count>
   </offer>
   <offer>
@@ -1517,7 +1517,7 @@
     <name>Life Extension БАД Melatonin, 6 Hour Timed Release, 3 mg 60 таблеток</name>
     <price>8516</price>
     <saleprice>8090</saleprice>
-    <count>5</count>
+    <count>4</count>
   </offer>
   <offer>
     <code>737870888062</code>
@@ -1550,8 +1550,8 @@
   <offer>
     <code>737870154112</code>
     <name>Life Extention Glutathione Cysteine 100 caps</name>
-    <price>18724</price>
-    <saleprice>9362</saleprice>
+    <price>18674</price>
+    <saleprice>9337</saleprice>
     <count>3</count>
   </offer>
   <offer>
@@ -1657,7 +1657,7 @@
     <name>Life Flo Iodine orange flavor 59 ml</name>
     <price>9468</price>
     <saleprice>4734</saleprice>
-    <count>58</count>
+    <count>69</count>
   </offer>
   <offer>
     <code>645951405308</code>
@@ -1671,7 +1671,7 @@
     <name>Life Tree D3+K2 5000 ME 30 таблеток</name>
     <price>5253</price>
     <saleprice>4990</saleprice>
-    <count>56</count>
+    <count>54</count>
   </offer>
   <offer>
     <code>400000000206</code>
@@ -1720,7 +1720,7 @@
     <name>Life Tree Magnesium chelate 90 capsules</name>
     <price>8527</price>
     <saleprice>8100</saleprice>
-    <count>236</count>
+    <count>234</count>
   </offer>
   <offer>
     <code>400000000725</code>
@@ -1739,8 +1739,8 @@
   <offer>
     <code>311845065315</code>
     <name>Mason Natural Folic Acid 400 mcg 100 tablets</name>
-    <price>3148</price>
-    <saleprice>2990</saleprice>
+    <price>3043</price>
+    <saleprice>2890</saleprice>
     <count>10</count>
   </offer>
   <offer>
@@ -1781,15 +1781,15 @@
   <offer>
     <code>2000000013756</code>
     <name>Миноксидил Boosh 15%</name>
-    <price>15316</price>
-    <saleprice>14550</saleprice>
+    <price>15159</price>
+    <saleprice>14401</saleprice>
     <count>3</count>
   </offer>
   <offer>
     <code>2000000013732</code>
     <name>Миноксидил Boosh 10%</name>
-    <price>10213</price>
-    <saleprice>9702</saleprice>
+    <price>10109</price>
+    <saleprice>9603</saleprice>
     <count>16</count>
   </offer>
   <offer>
@@ -1802,8 +1802,8 @@
   <offer>
     <code>2000000013725</code>
     <name>Миноксидил Boosh 5%</name>
-    <price>7835</price>
-    <saleprice>7443</saleprice>
+    <price>7765</price>
+    <saleprice>7376</saleprice>
     <count>6</count>
   </offer>
   <offer>
@@ -1823,8 +1823,8 @@
   <offer>
     <code>2040410075623</code>
     <name>iiSolutions Minoxidil 15% для мужчин 60 мл</name>
-    <price>17253</price>
-    <saleprice>16390</saleprice>
+    <price>20937</price>
+    <saleprice>19890</saleprice>
     <count>0</count>
   </offer>
   <offer>
@@ -1872,8 +1872,8 @@
   <offer>
     <code>047469044626</code>
     <name>Natrol Melatonin sleep 5 mg 60 tablets</name>
-    <price>8727</price>
-    <saleprice>8290</saleprice>
+    <price>8622</price>
+    <saleprice>8190</saleprice>
     <count>3</count>
   </offer>
   <offer>
@@ -1893,8 +1893,8 @@
   <offer>
     <code>068958028347</code>
     <name>Stress-Relax Adrenal Serenity 60 veg capsule</name>
-    <price>16008</price>
-    <saleprice>8004</saleprice>
+    <price>16020</price>
+    <saleprice>8010</saleprice>
     <count>8</count>
   </offer>
   <offer>
@@ -1972,7 +1972,7 @@
     <name>Natural Factors Thyroid Health Formula 60 veg capsules</name>
     <price>8516</price>
     <saleprice>8090</saleprice>
-    <count>13</count>
+    <count>12</count>
   </offer>
   <offer>
     <code>068958010557</code>
@@ -1993,7 +1993,7 @@
     <name>Natural Factors Vitamin D3 клубничный 10 мкг 400 МЕ 100 таблеток</name>
     <price>3990</price>
     <saleprice>3790</saleprice>
-    <count>2</count>
+    <count>4</count>
   </offer>
   <offer>
     <code>068958035444</code>
@@ -2355,8 +2355,8 @@
   <offer>
     <code>033674136607</code>
     <name>Nature's Way, Alive! Раз в день для мужчин 50 таблеток</name>
-    <price>10306</price>
-    <saleprice>9790</saleprice>
+    <price>10516</price>
+    <saleprice>9990</saleprice>
     <count>11</count>
   </offer>
   <offer>
@@ -2523,8 +2523,8 @@
   <offer>
     <code>733739047502</code>
     <name>NOW SLIPPERY ELM 400mg 100 VCAPS</name>
-    <price>7885</price>
-    <saleprice>7490</saleprice>
+    <price>7358</price>
+    <saleprice>6990</saleprice>
     <count>12</count>
   </offer>
   <offer>
@@ -2572,15 +2572,15 @@
   <offer>
     <code>733739003744</code>
     <name>NOW VIT D-3 5,000 IU 30 SGELS</name>
-    <price>2727</price>
-    <saleprice>2590</saleprice>
-    <count>51</count>
+    <price>2832</price>
+    <saleprice>2690</saleprice>
+    <count>50</count>
   </offer>
   <offer>
     <code>733739047045</code>
     <name>NOW EGCg Green Tea Extract 400 мг капсулы 90 шт</name>
-    <price>12937</price>
-    <saleprice>12290</saleprice>
+    <price>12832</price>
+    <saleprice>12190</saleprice>
     <count>2</count>
   </offer>
   <offer>
@@ -2628,8 +2628,8 @@
   <offer>
     <code>733739047564</code>
     <name>NOW SAW PALMETTO 320 MG  90 VGELS</name>
-    <price>16622</price>
-    <saleprice>15790</saleprice>
+    <price>16095</price>
+    <saleprice>15290</saleprice>
     <count>29</count>
   </offer>
   <offer>
@@ -2712,8 +2712,8 @@
   <offer>
     <code>733739045935</code>
     <name>Now Ashwagandha 450 mg 180 veg capsules</name>
-    <price>27464</price>
-    <saleprice>13732</saleprice>
+    <price>15779</price>
+    <saleprice>14990</saleprice>
     <count>9</count>
   </offer>
   <offer>
@@ -2763,13 +2763,13 @@
     <name>NOW Biotin 5000 мг 60 капсул</name>
     <price>4832</price>
     <saleprice>4590</saleprice>
-    <count>1</count>
+    <count>3</count>
   </offer>
   <offer>
     <code>733739004697</code>
     <name>NOW Biotin 1000 мг 100 капсул</name>
-    <price>8258</price>
-    <saleprice>4129</saleprice>
+    <price>8146</price>
+    <saleprice>4073</saleprice>
     <count>59</count>
   </offer>
   <offer>
@@ -2868,7 +2868,7 @@
     <name>Now C-1000 100 tablets</name>
     <price>12468</price>
     <saleprice>6234</saleprice>
-    <count>24</count>
+    <count>27</count>
   </offer>
   <offer>
     <code>733739006905</code>
@@ -2915,8 +2915,8 @@
   <offer>
     <code>733739012326</code>
     <name>Now Calcium Citrate 250 таблеток</name>
-    <price>23043</price>
-    <saleprice>21890</saleprice>
+    <price>22727</price>
+    <saleprice>21590</saleprice>
     <count>4</count>
   </offer>
   <offer>
@@ -3190,7 +3190,7 @@
     <name>Now Kids Kid Vits 120 chewables</name>
     <price>8622</price>
     <saleprice>8190</saleprice>
-    <count>0</count>
+    <count>1</count>
   </offer>
   <offer>
     <code>733739012333</code>
@@ -3216,9 +3216,9 @@
   <offer>
     <code>733739000774</code>
     <name>Now L-Cysteine 500 mg 100 tablets</name>
-    <price>9569</price>
-    <saleprice>9090</saleprice>
-    <count>5</count>
+    <price>10200</price>
+    <saleprice>9690</saleprice>
+    <count>4</count>
   </offer>
   <offer>
     <code>733739001658</code>
@@ -3288,7 +3288,7 @@
     <name>Now Liquid Chlorophyll 473 ml</name>
     <price>26514</price>
     <saleprice>13257</saleprice>
-    <count>10</count>
+    <count>9</count>
   </offer>
   <offer>
     <code>733739031754</code>
@@ -3307,8 +3307,8 @@
   <offer>
     <code>733739004819</code>
     <name>Now Niacin 500 mg vitamin B-3 100 veg capsules</name>
-    <price>10198</price>
-    <saleprice>5099</saleprice>
+    <price>5464</price>
+    <saleprice>5190</saleprice>
     <count>4</count>
   </offer>
   <offer>
@@ -3342,8 +3342,8 @@
   <offer>
     <code>733739012784</code>
     <name>Now Magnesium Calcium 250 tabletes</name>
-    <price>21253</price>
-    <saleprice>20190</saleprice>
+    <price>21148</price>
+    <saleprice>20090</saleprice>
     <count>3</count>
   </offer>
   <offer>
@@ -3363,9 +3363,9 @@
   <offer>
     <code>733739012944</code>
     <name>Now Magnesium Citrate 120 veg capsules</name>
-    <price>9464</price>
-    <saleprice>8990</saleprice>
-    <count>0</count>
+    <price>16898</price>
+    <saleprice>8449</saleprice>
+    <count>3</count>
   </offer>
   <offer>
     <code>733739012982</code>
@@ -3407,7 +3407,7 @@
     <name>Now Magnesium Malate Caps 180 veg capsules</name>
     <price>12095</price>
     <saleprice>11490</saleprice>
-    <count>3</count>
+    <count>2</count>
   </offer>
   <offer>
     <code>733739023902</code>
@@ -3566,8 +3566,8 @@
   <offer>
     <code>733739014481</code>
     <name>Now Potassium Citrate 99 mg 180 veg capsules</name>
-    <price>7464</price>
-    <saleprice>7090</saleprice>
+    <price>7253</price>
+    <saleprice>6890</saleprice>
     <count>8</count>
   </offer>
   <offer>
@@ -3666,7 +3666,7 @@
     <name>NOW Selenium 100mg 100 tabletes</name>
     <price>3990</price>
     <saleprice>3790</saleprice>
-    <count>7</count>
+    <count>8</count>
   </offer>
   <offer>
     <code>733739047397</code>
@@ -3783,8 +3783,8 @@
   <offer>
     <code>733739003300</code>
     <name>NOW Vitamin A 10000 100 softgels</name>
-    <price>3779</price>
-    <saleprice>3590</saleprice>
+    <price>7070</price>
+    <saleprice>3535</saleprice>
     <count>2</count>
   </offer>
   <offer>
@@ -3848,7 +3848,7 @@
     <name>NOW Vitamin D-3 5000 IU 120 капсул</name>
     <price>5253</price>
     <saleprice>4990</saleprice>
-    <count>2</count>
+    <count>0</count>
   </offer>
   <offer>
     <code>733739003737</code>
@@ -3862,7 +3862,7 @@
     <name>NOW Vitamin D-3 50000 IU 50 капсул</name>
     <price>9358</price>
     <saleprice>8890</saleprice>
-    <count>0</count>
+    <count>3</count>
   </offer>
   <offer>
     <code>733739003713</code>
@@ -3944,9 +3944,9 @@
   <offer>
     <code>728177004507</code>
     <name>Nutribiotic Sodium Ascorbate 227 g</name>
-    <price>9253</price>
-    <saleprice>8790</saleprice>
-    <count>0</count>
+    <price>10516</price>
+    <saleprice>9990</saleprice>
+    <count>27</count>
   </offer>
   <offer>
     <code>728177004606</code>
@@ -3974,7 +3974,7 @@
     <name>Nutricost Women Myo &amp; D-Chiro Inositol, 120 капсул</name>
     <price>9464</price>
     <saleprice>8990</saleprice>
-    <count>402</count>
+    <count>400</count>
   </offer>
   <offer>
     <code>810014675275</code>
@@ -4021,8 +4021,8 @@
   <offer>
     <code>7603720032875</code>
     <name>Magnesium Citrate Tablets 200mg 250 SNT</name>
-    <price>36411</price>
-    <saleprice>34590</saleprice>
+    <price>35990</price>
+    <saleprice>34190</saleprice>
     <count>2</count>
   </offer>
   <offer>
@@ -4035,8 +4035,8 @@
   <offer>
     <code>7603720033520</code>
     <name>Zinc Picolinate 50мг VCAPS 60 SNT</name>
-    <price>15358</price>
-    <saleprice>14590</saleprice>
+    <price>20937</price>
+    <saleprice>19890</saleprice>
     <count>0</count>
   </offer>
   <offer>
@@ -4084,8 +4084,8 @@
   <offer>
     <code>076280083330</code>
     <name>Solaray Total Cleance Lymph 60 veg capsules</name>
-    <price>8832</price>
-    <saleprice>8390</saleprice>
+    <price>8727</price>
+    <saleprice>8290</saleprice>
     <count>3</count>
   </offer>
   <offer>
@@ -4093,7 +4093,7 @@
     <name>Solaray Vitamin D3 + K2 125 mcg 60 vegcaps</name>
     <price>16836</price>
     <saleprice>8418</saleprice>
-    <count>1</count>
+    <count>2</count>
   </offer>
   <offer>
     <code>076280574456</code>
@@ -4168,8 +4168,8 @@
   <offer>
     <code>033984004320</code>
     <name>Solgar Calcium citrate with vitamin D3 240 tablets</name>
-    <price>21464</price>
-    <saleprice>20390</saleprice>
+    <price>20411</price>
+    <saleprice>19390</saleprice>
     <count>1</count>
   </offer>
   <offer>
@@ -4212,7 +4212,7 @@
     <name>Solgar Biotin 300 mcg 100 tablets</name>
     <price>6411</price>
     <saleprice>6090</saleprice>
-    <count>2</count>
+    <count>1</count>
   </offer>
   <offer>
     <code>33984041141</code>
@@ -4261,7 +4261,7 @@
     <name>Solgar Gentle Iron 25mg 90 veg capsules</name>
     <price>14726</price>
     <saleprice>7363</saleprice>
-    <count>8</count>
+    <count>15</count>
   </offer>
   <offer>
     <code>033984012509</code>
@@ -4324,7 +4324,7 @@
     <name>Source Naturals Source Naturals, Берберин, 500 мг, 30 вегетарианских капсул капсулы 30 шт</name>
     <price>8306</price>
     <saleprice>7890</saleprice>
-    <count>1</count>
+    <count>7</count>
   </offer>
   <offer>
     <code>021078028918</code>
@@ -4373,7 +4373,7 @@
     <name>Source Naturals Source Naturals, Магний глицинат, 100мг таблетки 60 шт</name>
     <price>6832</price>
     <saleprice>6490</saleprice>
-    <count>9</count>
+    <count>8</count>
   </offer>
   <offer>
     <code>087614027197</code>
@@ -4392,8 +4392,8 @@
   <offer>
     <code>087614024684</code>
     <name>Swanson Copper 2 mg 60 capsules</name>
-    <price>4516</price>
-    <saleprice>4290</saleprice>
+    <price>4306</price>
+    <saleprice>4090</saleprice>
     <count>0</count>
   </offer>
   <offer>
@@ -4406,15 +4406,15 @@
   <offer>
     <code>087614022611</code>
     <name>Swanson DHEA 50 mg 120 capsules</name>
-    <price>17674</price>
-    <saleprice>16790</saleprice>
+    <price>17569</price>
+    <saleprice>16690</saleprice>
     <count>0</count>
   </offer>
   <offer>
     <code>087614110417</code>
     <name>Swanson DHEA 10 mg 120 capsules</name>
-    <price>4937</price>
-    <saleprice>4690</saleprice>
+    <price>4832</price>
+    <saleprice>4590</saleprice>
     <count>2</count>
   </offer>
   <offer>
@@ -4427,8 +4427,8 @@
   <offer>
     <code>087614040134</code>
     <name>Swanson Water Pills мочегонное 120 tablets</name>
-    <price>6516</price>
-    <saleprice>6190</saleprice>
+    <price>6411</price>
+    <saleprice>6090</saleprice>
     <count>7</count>
   </offer>
   <offer>
@@ -4455,8 +4455,8 @@
   <offer>
     <code>087614015316</code>
     <name>Swanson Vitamins Full Spectrum Burdock Root 460 mg 100 caps</name>
-    <price>4411</price>
-    <saleprice>4190</saleprice>
+    <price>4306</price>
+    <saleprice>4090</saleprice>
     <count>4</count>
   </offer>
   <offer>
@@ -4525,8 +4525,8 @@
   <offer>
     <code>878941003578</code>
     <name>Trace minerals Ionic Calcium 200 mg 59 ml</name>
-    <price>16727</price>
-    <saleprice>15890</saleprice>
+    <price>16622</price>
+    <saleprice>15790</saleprice>
     <count>2</count>
   </offer>
   <offer>
@@ -4539,8 +4539,8 @@
   <offer>
     <code>878941003073</code>
     <name>Trace minerals Ionic Iodine 225 mcg 59 ml</name>
-    <price>14095</price>
-    <saleprice>13390</saleprice>
+    <price>13990</price>
+    <saleprice>13290</saleprice>
     <count>3</count>
   </offer>
   <offer>
@@ -4588,15 +4588,15 @@
   <offer>
     <code>6009544929284</code>
     <name>BCAA Amino Gro, 200 g, USN (Wild berries</name>
-    <price>11464</price>
-    <saleprice>10890</saleprice>
+    <price>11569</price>
+    <saleprice>10990</saleprice>
     <count>1</count>
   </offer>
   <offer>
     <code>6009544954774</code>
     <name>Beta Alanine Unflavoured 300g, USN</name>
-    <price>12516</price>
-    <saleprice>11890</saleprice>
+    <price>12832</price>
+    <saleprice>12190</saleprice>
     <count>2</count>
   </offer>
   <offer>
@@ -4737,7 +4737,7 @@
     <name>Fairhaven Health Myo-Inositol 120 caps</name>
     <price>16306</price>
     <saleprice>15490</saleprice>
-    <count>4</count>
+    <count>6</count>
   </offer>
   <offer>
     <code>844197011933</code>
@@ -4875,15 +4875,15 @@
   <offer>
     <code>2039617008725</code>
     <name>21st Century B-12 110 таблеток 1000mcg</name>
-    <price>9742</price>
-    <saleprice>4871</saleprice>
+    <price>9752</price>
+    <saleprice>4876</saleprice>
     <count>21</count>
   </offer>
   <offer>
     <code>2037639918022</code>
     <name>21st Century B-12 110 таблеток 1000mcg</name>
-    <price>9742</price>
-    <saleprice>4871</saleprice>
+    <price>9752</price>
+    <saleprice>4876</saleprice>
     <count>21</count>
   </offer>
   <offer>
@@ -4903,15 +4903,15 @@
   <offer>
     <code>2037594075396</code>
     <name>21st Centry Calcium 1200 mg 90 softgels</name>
-    <price>13804</price>
-    <saleprice>6902</saleprice>
+    <price>13810</price>
+    <saleprice>6905</saleprice>
     <count>9</count>
   </offer>
   <offer>
     <code>2037719423934</code>
     <name>21st Centry Calcium 1200 mg 90 softgels</name>
-    <price>13804</price>
-    <saleprice>6902</saleprice>
+    <price>13810</price>
+    <saleprice>6905</saleprice>
     <count>9</count>
   </offer>
   <offer>
@@ -4924,9 +4924,9 @@
   <offer>
     <code>2037453721716</code>
     <name>21st Century Calcium Magnesium Zinc + D3 90 таблеток</name>
-    <price>3885</price>
-    <saleprice>3690</saleprice>
-    <count>204</count>
+    <price>3674</price>
+    <saleprice>3490</saleprice>
+    <count>201</count>
   </offer>
   <offer>
     <code>2037453735904</code>
@@ -4954,7 +4954,7 @@
     <name>21st Century Folic Acid 400 mcg 250 tablets</name>
     <price>3253</price>
     <saleprice>3090</saleprice>
-    <count>46</count>
+    <count>57</count>
   </offer>
   <offer>
     <code>2037534502647</code>
@@ -4975,7 +4975,7 @@
     <name>21st Century Melatonin 3 mg 90 tablets</name>
     <price>3885</price>
     <saleprice>3690</saleprice>
-    <count>22</count>
+    <count>21</count>
   </offer>
   <offer>
     <code>2037594253862</code>
@@ -4989,35 +4989,35 @@
     <name>21st Century Mega Multi для женщин 90 таблеток</name>
     <price>16420</price>
     <saleprice>8210</saleprice>
-    <count>17</count>
+    <count>16</count>
   </offer>
   <offer>
     <code>2037719470884</code>
     <name>21st Century Mega Multi для женщин 90 таблеток</name>
     <price>16420</price>
     <saleprice>8210</saleprice>
-    <count>17</count>
+    <count>16</count>
   </offer>
   <offer>
     <code>2037719486649</code>
     <name>21st Century Mega Multi для мужчин 90 таблеток</name>
     <price>9464</price>
     <saleprice>8990</saleprice>
-    <count>29</count>
+    <count>27</count>
   </offer>
   <offer>
     <code>2037619031116</code>
     <name>21st Century Mega Multi для мужчин 90 таблеток</name>
     <price>9464</price>
     <saleprice>8990</saleprice>
-    <count>29</count>
+    <count>27</count>
   </offer>
   <offer>
     <code>2039132707295</code>
     <name>21st Century One Daily Men's 100 таблеток</name>
     <price>4727</price>
     <saleprice>4490</saleprice>
-    <count>23</count>
+    <count>29</count>
   </offer>
   <offer>
     <code>2037597552085</code>
@@ -5038,14 +5038,14 @@
     <name>21st Century One Daily Women's 100 таблеток</name>
     <price>4516</price>
     <saleprice>4290</saleprice>
-    <count>16</count>
+    <count>20</count>
   </offer>
   <offer>
     <code>2038561616024</code>
     <name>21st Century One Daily Women's 100 таблеток</name>
     <price>4516</price>
     <saleprice>4290</saleprice>
-    <count>16</count>
+    <count>20</count>
   </offer>
   <offer>
     <code>2037719929412</code>
@@ -5129,27 +5129,27 @@
     <name>21st Century Vitamin C 1000 мг 110 таблеток</name>
     <price>7358</price>
     <saleprice>6990</saleprice>
-    <count>1</count>
+    <count>2</count>
   </offer>
   <offer>
     <code>2037602165392</code>
     <name>21st Century Vitamin C 1000 мг 110 таблеток</name>
     <price>7358</price>
     <saleprice>6990</saleprice>
-    <count>1</count>
+    <count>2</count>
   </offer>
   <offer>
     <code>2037602959625</code>
     <name>21st Century Vitamin E 400IU 180 mg 110 softgels</name>
-    <price>10902</price>
-    <saleprice>5451</saleprice>
+    <price>10852</price>
+    <saleprice>5426</saleprice>
     <count>59</count>
   </offer>
   <offer>
     <code>2041100755283</code>
     <name>21st Century Vitamin E 400IU 180 mg 110 softgels</name>
-    <price>10902</price>
-    <saleprice>5451</saleprice>
+    <price>10852</price>
+    <saleprice>5426</saleprice>
     <count>59</count>
   </offer>
   <offer>
@@ -5176,8 +5176,8 @@
   <offer>
     <code>2037697149406</code>
     <name>Callifornia Gold Nutrition Collagen Peptides без витамина С 200gr</name>
-    <price>11253</price>
-    <saleprice>10690</saleprice>
+    <price>19728</price>
+    <saleprice>9864</saleprice>
     <count>1</count>
   </offer>
   <offer>
@@ -5239,8 +5239,8 @@
   <offer>
     <code>2037541688181</code>
     <name>California Gold Nutrition Gold C Vitamin C 500 мг 240 капсул</name>
-    <price>9885</price>
-    <saleprice>9390</saleprice>
+    <price>9779</price>
+    <saleprice>9290</saleprice>
     <count>1</count>
   </offer>
   <offer>
@@ -5276,14 +5276,14 @@
     <name>California Gold Nutrition Magnesium Bisglycinate 200 mg 60 veggie caps</name>
     <price>11684</price>
     <saleprice>5842</saleprice>
-    <count>38</count>
+    <count>37</count>
   </offer>
   <offer>
     <code>2039403268869</code>
     <name>California Gold Nutrition Magnesium Bisglycinate 200 mg 60 veggie caps</name>
     <price>11684</price>
     <saleprice>5842</saleprice>
-    <count>38</count>
+    <count>37</count>
   </offer>
   <offer>
     <code>2039571604612</code>
@@ -5358,15 +5358,15 @@
   <offer>
     <code>88395055720</code>
     <name>Carlson Chelated Iron 27 mg, 250 tablets</name>
-    <price>15674</price>
-    <saleprice>14890</saleprice>
+    <price>15569</price>
+    <saleprice>14790</saleprice>
     <count>5</count>
   </offer>
   <offer>
     <code>88395015267</code>
     <name>Carlson Super Omega-3 1200 mg 180softgels</name>
-    <price>31569</price>
-    <saleprice>29990</saleprice>
+    <price>31253</price>
+    <saleprice>29690</saleprice>
     <count>2</count>
   </offer>
   <offer>
@@ -5414,23 +5414,23 @@
   <offer>
     <code>2037604936310</code>
     <name>ChildLife Echinacea 30 мл</name>
-    <price>14960</price>
-    <saleprice>7480</saleprice>
-    <count>7</count>
+    <price>14938</price>
+    <saleprice>7469</saleprice>
+    <count>6</count>
   </offer>
   <offer>
     <code>2037694316900</code>
     <name>ChildLife Echinacea 30 мл</name>
-    <price>14960</price>
-    <saleprice>7480</saleprice>
-    <count>7</count>
+    <price>14938</price>
+    <saleprice>7469</saleprice>
+    <count>6</count>
   </offer>
   <offer>
     <code>2040549268989</code>
     <name>ChildLife Echinacea 30 мл</name>
-    <price>14960</price>
-    <saleprice>7480</saleprice>
-    <count>7</count>
+    <price>14938</price>
+    <saleprice>7469</saleprice>
+    <count>6</count>
   </offer>
   <offer>
     <code>2037621385788</code>
@@ -5556,14 +5556,14 @@
     <name>Doctor's Best Magnesium 200mg, 120 tabletes</name>
     <price>15818</price>
     <saleprice>7909</saleprice>
-    <count>85</count>
+    <count>83</count>
   </offer>
   <offer>
     <code>2040530061254</code>
     <name>Doctor's Best Magnesium 200mg, 120 tabletes</name>
     <price>15818</price>
     <saleprice>7909</saleprice>
-    <count>85</count>
+    <count>83</count>
   </offer>
   <offer>
     <code>2037606156723</code>
@@ -5589,23 +5589,23 @@
   <offer>
     <code>2041100951074</code>
     <name>Doctor's Best Vitamin D3 5.000 iu 180 softgels</name>
-    <price>9312</price>
-    <saleprice>4656</saleprice>
-    <count>191</count>
+    <price>9036</price>
+    <saleprice>4518</saleprice>
+    <count>188</count>
   </offer>
   <offer>
     <code>2036974020322</code>
     <name>Doctor's Best Vitamin D3 5.000 iu 180 softgels</name>
-    <price>9312</price>
-    <saleprice>4656</saleprice>
-    <count>191</count>
+    <price>9036</price>
+    <saleprice>4518</saleprice>
+    <count>188</count>
   </offer>
   <offer>
     <code>2037604971533</code>
     <name>Doctor's Best Vitamin D3 5.000 iu 180 softgels</name>
-    <price>9312</price>
-    <saleprice>4656</saleprice>
-    <count>191</count>
+    <price>9036</price>
+    <saleprice>4518</saleprice>
+    <count>188</count>
   </offer>
   <offer>
     <code>2037596733829</code>
@@ -5647,7 +5647,7 @@
     <name>Jarrow Formulas Метилфолат 400 мкг 60 капсул</name>
     <price>4411</price>
     <saleprice>4190</saleprice>
-    <count>231</count>
+    <count>230</count>
   </offer>
   <offer>
     <code>2037658636884</code>
@@ -5773,14 +5773,14 @@
     <name>Life Tree D3+K2 5000 ME 30 таблеток</name>
     <price>5253</price>
     <saleprice>4990</saleprice>
-    <count>56</count>
+    <count>54</count>
   </offer>
   <offer>
     <code>2041376231313</code>
     <name>Life Tree D3+K2 5000 ME 30 таблеток</name>
     <price>5253</price>
     <saleprice>4990</saleprice>
-    <count>56</count>
+    <count>54</count>
   </offer>
   <offer>
     <code>2041517589990</code>
@@ -5850,28 +5850,28 @@
     <name>Life Tree Magnesium chelate 90 capsules</name>
     <price>8527</price>
     <saleprice>8100</saleprice>
-    <count>236</count>
+    <count>234</count>
   </offer>
   <offer>
     <code>2037680788902</code>
     <name>Life Tree Magnesium chelate 90 capsules</name>
     <price>8527</price>
     <saleprice>8100</saleprice>
-    <count>236</count>
+    <count>234</count>
   </offer>
   <offer>
     <code>2050452128263</code>
     <name>Life Tree Magnesium chelate 90 capsules</name>
     <price>8527</price>
     <saleprice>8100</saleprice>
-    <count>236</count>
+    <count>234</count>
   </offer>
   <offer>
     <code>2050086248382</code>
     <name>Life Tree Magnesium chelate 90 capsules</name>
     <price>8527</price>
     <saleprice>8100</saleprice>
-    <count>236</count>
+    <count>234</count>
   </offer>
   <offer>
     <code>4670227414834</code>
@@ -5976,7 +5976,7 @@
     <name>Natural Factors Vitamin D3 клубничный 10 мкг 400 МЕ 100 таблеток</name>
     <price>3990</price>
     <saleprice>3790</saleprice>
-    <count>2</count>
+    <count>4</count>
   </offer>
   <offer>
     <code>2037606149916</code>
@@ -6228,20 +6228,20 @@
     <name>NOW Biotin 5000 мг 60 капсул</name>
     <price>4832</price>
     <saleprice>4590</saleprice>
-    <count>1</count>
+    <count>3</count>
   </offer>
   <offer>
     <code>2037712330208</code>
     <name>NOW Biotin 1000 мг 100 капсул</name>
-    <price>8258</price>
-    <saleprice>4129</saleprice>
+    <price>8146</price>
+    <saleprice>4073</saleprice>
     <count>59</count>
   </offer>
   <offer>
     <code>2041360339834</code>
     <name>NOW Biotin 1000 мг 100 капсул</name>
-    <price>8258</price>
-    <saleprice>4129</saleprice>
+    <price>8146</price>
+    <saleprice>4073</saleprice>
     <count>59</count>
   </offer>
   <offer>
@@ -6305,7 +6305,7 @@
     <name>Now C-1000 100 tablets</name>
     <price>12468</price>
     <saleprice>6234</saleprice>
-    <count>24</count>
+    <count>27</count>
   </offer>
   <offer>
     <code>2037712281296</code>
@@ -6396,7 +6396,7 @@
     <name>Now Liquid Chlorophyll 473 ml</name>
     <price>26514</price>
     <saleprice>13257</saleprice>
-    <count>10</count>
+    <count>9</count>
   </offer>
   <offer>
     <code>2037681002380</code>
@@ -6422,16 +6422,16 @@
   <offer>
     <code>2037681208225</code>
     <name>Now Magnesium Citrate 120 veg capsules</name>
-    <price>9464</price>
-    <saleprice>8990</saleprice>
-    <count>0</count>
+    <price>16898</price>
+    <saleprice>8449</saleprice>
+    <count>3</count>
   </offer>
   <offer>
     <code>2039482623368</code>
     <name>Now Magnesium Citrate 120 veg capsules</name>
-    <price>9464</price>
-    <saleprice>8990</saleprice>
-    <count>0</count>
+    <price>16898</price>
+    <saleprice>8449</saleprice>
+    <count>3</count>
   </offer>
   <offer>
     <code>2041342441524</code>
@@ -6515,14 +6515,14 @@
     <name>NOW Selenium 100mg 100 tabletes</name>
     <price>3990</price>
     <saleprice>3790</saleprice>
-    <count>7</count>
+    <count>8</count>
   </offer>
   <offer>
     <code>2042110634865</code>
     <name>NOW Selenium 100mg 100 tabletes</name>
     <price>3990</price>
     <saleprice>3790</saleprice>
-    <count>7</count>
+    <count>8</count>
   </offer>
   <offer>
     <code>2038175132435</code>
@@ -6639,22 +6639,22 @@
   <offer>
     <code>2037639779517</code>
     <name>NOW Vitamin A 10000 100 softgels</name>
-    <price>3779</price>
-    <saleprice>3590</saleprice>
+    <price>7070</price>
+    <saleprice>3535</saleprice>
     <count>2</count>
   </offer>
   <offer>
     <code>2038321625990</code>
     <name>NOW Vitamin A 10000 100 softgels</name>
-    <price>3779</price>
-    <saleprice>3590</saleprice>
+    <price>7070</price>
+    <saleprice>3535</saleprice>
     <count>2</count>
   </offer>
   <offer>
     <code>2042110568207</code>
     <name>NOW Vitamin A 10000 100 softgels</name>
-    <price>3779</price>
-    <saleprice>3590</saleprice>
+    <price>7070</price>
+    <saleprice>3535</saleprice>
     <count>2</count>
   </offer>
   <offer>
@@ -6676,14 +6676,14 @@
     <name>NOW Vitamin D-3 5000 IU 120 капсул</name>
     <price>5253</price>
     <saleprice>4990</saleprice>
-    <count>2</count>
+    <count>0</count>
   </offer>
   <offer>
     <code>2041141095720</code>
     <name>NOW Vitamin D-3 5000 IU 120 капсул</name>
     <price>5253</price>
     <saleprice>4990</saleprice>
-    <count>2</count>
+    <count>0</count>
   </offer>
   <offer>
     <code>2038175133145</code>
@@ -6765,8 +6765,8 @@
   <offer>
     <code>76280083330</code>
     <name>Solaray Total Cleance Lymph 60 veg capsules</name>
-    <price>8832</price>
-    <saleprice>8390</saleprice>
+    <price>8727</price>
+    <saleprice>8290</saleprice>
     <count>3</count>
   </offer>
   <offer>
@@ -6774,7 +6774,7 @@
     <name>Solaray Vitamin D3 + K2 125 mcg 60 vegcaps</name>
     <price>16836</price>
     <saleprice>8418</saleprice>
-    <count>1</count>
+    <count>2</count>
   </offer>
   <offer>
     <code>033984037205</code>
@@ -6802,7 +6802,7 @@
     <name>Solgar Biotin 300 mcg 100 tablets</name>
     <price>6411</price>
     <saleprice>6090</saleprice>
-    <count>2</count>
+    <count>1</count>
   </offer>
   <offer>
     <code>033984010574</code>
@@ -6863,8 +6863,8 @@
   <offer>
     <code>87614024684</code>
     <name>Swanson Copper 2 mg 60 capsules</name>
-    <price>4516</price>
-    <saleprice>4290</saleprice>
+    <price>4306</price>
+    <saleprice>4090</saleprice>
     <count>1</count>
   </offer>
   <offer>
@@ -6877,15 +6877,15 @@
   <offer>
     <code>87614022611</code>
     <name>Swanson DHEA 50 mg 120 capsules</name>
-    <price>17674</price>
-    <saleprice>16790</saleprice>
+    <price>17569</price>
+    <saleprice>16690</saleprice>
     <count>6</count>
   </offer>
   <offer>
     <code>87614040134</code>
     <name>Swanson Water Pills мочегонное 120 tablets</name>
-    <price>6516</price>
-    <saleprice>6190</saleprice>
+    <price>6411</price>
+    <saleprice>6090</saleprice>
     <count>7</count>
   </offer>
   <offer>
@@ -6947,8 +6947,8 @@
   <offer>
     <code>2037625757865</code>
     <name>Trace minerals Ionic Iodine 225 mcg 59 ml</name>
-    <price>14095</price>
-    <saleprice>13390</saleprice>
+    <price>13990</price>
+    <saleprice>13290</saleprice>
     <count>3</count>
   </offer>
   <offer>
