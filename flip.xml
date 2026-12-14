@@ -369,7 +369,7 @@
     <name>21st Century Vitamin C 1000 мг 60 таблеток</name>
     <price>3569</price>
     <saleprice>3390</saleprice>
-    <count>1</count>
+    <count>0</count>
   </offer>
   <offer>
     <code>740985280300</code>
@@ -1741,7 +1741,7 @@
     <name>Mason Natural Folic Acid 400 mcg 100 tablets</name>
     <price>3148</price>
     <saleprice>2990</saleprice>
-    <count>10</count>
+    <count>9</count>
   </offer>
   <offer>
     <code>311845176813</code>
@@ -2476,7 +2476,7 @@
     <name>NOW SELENIUM 200mcg 90 VCAPS</name>
     <price>5043</price>
     <saleprice>4790</saleprice>
-    <count>56</count>
+    <count>55</count>
   </offer>
   <offer>
     <code>733739031372</code>
@@ -3204,7 +3204,7 @@
     <name>Now L-Arginine 500 mg 100 Veg Capsules</name>
     <price>5990</price>
     <saleprice>5690</saleprice>
-    <count>59</count>
+    <count>58</count>
   </offer>
   <offer>
     <code>733739000729</code>
@@ -3918,7 +3918,7 @@
     <name>Now Zinc Picolinate 50mg 60 veg capsules</name>
     <price>4727</price>
     <saleprice>4490</saleprice>
-    <count>3</count>
+    <count>2</count>
   </offer>
   <offer>
     <code>733739015525</code>
@@ -4373,7 +4373,7 @@
     <name>Source Naturals Source Naturals, Магний глицинат, 100мг таблетки 60 шт</name>
     <price>6832</price>
     <saleprice>6490</saleprice>
-    <count>4</count>
+    <count>3</count>
   </offer>
   <offer>
     <code>087614027197</code>
@@ -6740,6 +6740,13 @@
     <price>8095</price>
     <saleprice>7690</saleprice>
     <count>15</count>
+  </offer>
+  <offer>
+    <code>2065114017588</code>
+    <name>Nutricost Women Myo &amp; D-Chiro Inositol, 120 капсул</name>
+    <price>9358</price>
+    <saleprice>8890</saleprice>
+    <count>394</count>
   </offer>
   <offer>
     <code>2037625497500</code>
