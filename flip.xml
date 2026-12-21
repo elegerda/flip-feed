@@ -145,14 +145,14 @@
     <name>21st Century Calcium Citrate + D3 75 tabletes</name>
     <price>4622</price>
     <saleprice>4390</saleprice>
-    <count>7</count>
+    <count>6</count>
   </offer>
   <offer>
     <code>740985222638</code>
     <name>21st Century Calcium Magnesium Zinc + D3 90 таблеток</name>
     <price>3990</price>
     <saleprice>3790</saleprice>
-    <count>352</count>
+    <count>350</count>
   </offer>
   <offer>
     <code>740985213681</code>
@@ -187,7 +187,7 @@
     <name>21st Century Folic Acid 400 mcg 250 tablets</name>
     <price>3253</price>
     <saleprice>3090</saleprice>
-    <count>41</count>
+    <count>40</count>
   </offer>
   <offer>
     <code>740985226704</code>
@@ -418,7 +418,7 @@
     <name>21st Century Zinc 50 мг 60 таблеток</name>
     <price>2411</price>
     <saleprice>2290</saleprice>
-    <count>46</count>
+    <count>45</count>
   </offer>
   <offer>
     <code>740985226728</code>
@@ -537,7 +537,7 @@
     <name>California Gold Nutrition Astaxanthin AstaLif 12 mg 30 veg softgels</name>
     <price>8516</price>
     <saleprice>8090</saleprice>
-    <count>9</count>
+    <count>8</count>
   </offer>
   <offer>
     <code>898220019694</code>
@@ -670,7 +670,7 @@
     <name>California Gold Nutrition Gold C Vitamin C 1000 мг 60 капсул</name>
     <price>7396</price>
     <saleprice>3698</saleprice>
-    <count>101</count>
+    <count>100</count>
   </offer>
   <offer>
     <code>898220009343</code>
@@ -726,7 +726,7 @@
     <name>California Gold Nutrition L-Theanine 100 mg 30 veg capsules</name>
     <price>3885</price>
     <saleprice>3690</saleprice>
-    <count>35</count>
+    <count>34</count>
   </offer>
   <offer>
     <code>898220012428</code>
@@ -1139,7 +1139,7 @@
     <name>Doctor's Best High Absorption CoQ10 100 mg 60 softgels</name>
     <price>8937</price>
     <saleprice>8490</saleprice>
-    <count>7</count>
+    <count>6</count>
   </offer>
   <offer>
     <code>753950001046</code>
@@ -1216,7 +1216,7 @@
     <name>Doctor's Best Magnesium 200mg, 120 tabletes</name>
     <price>8727</price>
     <saleprice>8290</saleprice>
-    <count>79</count>
+    <count>78</count>
   </offer>
   <offer>
     <code>753950002791</code>
@@ -1237,7 +1237,7 @@
     <name>Doctor's Best Vitamin D3 5.000 iu 180 softgels</name>
     <price>9114</price>
     <saleprice>4557</saleprice>
-    <count>155</count>
+    <count>154</count>
   </offer>
   <offer>
     <code>670480981207</code>
@@ -2574,7 +2574,7 @@
     <name>NOW MELATONIN 3mg 90 LOZ</name>
     <price>3674</price>
     <saleprice>3490</saleprice>
-    <count>33</count>
+    <count>32</count>
   </offer>
   <offer>
     <code>733739046062</code>
@@ -4191,7 +4191,7 @@
     <name>Nutricost Women Myo &amp; D-Chiro Inositol, 120 капсул</name>
     <price>9569</price>
     <saleprice>9090</saleprice>
-    <count>374</count>
+    <count>372</count>
   </offer>
   <offer>
     <code>810014675275</code>
@@ -5150,7 +5150,7 @@
     <name>21st Century Calcium Magnesium Zinc + D3 90 таблеток</name>
     <price>3990</price>
     <saleprice>3790</saleprice>
-    <count>352</count>
+    <count>350</count>
   </offer>
   <offer>
     <code>2037453735904</code>
@@ -5178,7 +5178,7 @@
     <name>21st Century Folic Acid 400 mcg 250 tablets</name>
     <price>3253</price>
     <saleprice>3090</saleprice>
-    <count>41</count>
+    <count>40</count>
   </offer>
   <offer>
     <code>2037534502647</code>
@@ -5381,7 +5381,7 @@
     <name>21st Century Zinc 50 мг 60 таблеток</name>
     <price>2411</price>
     <saleprice>2290</saleprice>
-    <count>46</count>
+    <count>45</count>
   </offer>
   <offer>
     <code>2037602977902</code>
@@ -5780,14 +5780,14 @@
     <name>Doctor's Best Magnesium 200mg, 120 tabletes</name>
     <price>8727</price>
     <saleprice>8290</saleprice>
-    <count>79</count>
+    <count>78</count>
   </offer>
   <offer>
     <code>2040530061254</code>
     <name>Doctor's Best Magnesium 200mg, 120 tabletes</name>
     <price>8727</price>
     <saleprice>8290</saleprice>
-    <count>79</count>
+    <count>78</count>
   </offer>
   <offer>
     <code>2037606156723</code>
@@ -5815,21 +5815,21 @@
     <name>Doctor's Best Vitamin D3 5.000 iu 180 softgels</name>
     <price>9114</price>
     <saleprice>4557</saleprice>
-    <count>155</count>
+    <count>154</count>
   </offer>
   <offer>
     <code>2036974020322</code>
     <name>Doctor's Best Vitamin D3 5.000 iu 180 softgels</name>
     <price>9114</price>
     <saleprice>4557</saleprice>
-    <count>155</count>
+    <count>154</count>
   </offer>
   <offer>
     <code>2037604971533</code>
     <name>Doctor's Best Vitamin D3 5.000 iu 180 softgels</name>
     <price>9114</price>
     <saleprice>4557</saleprice>
-    <count>155</count>
+    <count>154</count>
   </offer>
   <offer>
     <code>2037596733829</code>
@@ -6970,14 +6970,14 @@
     <name>Nutricost Women Myo &amp; D-Chiro Inositol, 120 капсул</name>
     <price>9569</price>
     <saleprice>9090</saleprice>
-    <count>374</count>
+    <count>372</count>
   </offer>
   <offer>
     <code>2065205874021</code>
     <name>Nutricost Women Myo &amp; D-Chiro Inositol, 120 капсул</name>
     <price>9569</price>
     <saleprice>9090</saleprice>
-    <count>374</count>
+    <count>372</count>
   </offer>
   <offer>
     <code>2037625497500</code>
