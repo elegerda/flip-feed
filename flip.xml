@@ -75,7 +75,7 @@
     <name>21st Century B-complex plus vitamin C 100 tablets</name>
     <price>5253</price>
     <saleprice>4990</saleprice>
-    <count>5</count>
+    <count>4</count>
   </offer>
   <offer>
     <code>740985275047</code>
@@ -138,7 +138,7 @@
     <name>21st Century Calcium 600+D3 75 tablets розовый</name>
     <price>2937</price>
     <saleprice>2790</saleprice>
-    <count>4</count>
+    <count>3</count>
   </offer>
   <offer>
     <code>740985274927</code>
@@ -152,7 +152,7 @@
     <name>21st Century Calcium Magnesium Zinc + D3 90 таблеток</name>
     <price>3674</price>
     <saleprice>3490</saleprice>
-    <count>404</count>
+    <count>402</count>
   </offer>
   <offer>
     <code>740985213681</code>
@@ -201,7 +201,7 @@
     <name>21st Century Magnesium 250mg 110 tablets</name>
     <price>2622</price>
     <saleprice>2490</saleprice>
-    <count>18</count>
+    <count>17</count>
   </offer>
   <offer>
     <code>740985212400</code>
@@ -257,7 +257,7 @@
     <name>21st Century One Daily Women's 100 таблеток</name>
     <price>4622</price>
     <saleprice>4390</saleprice>
-    <count>32</count>
+    <count>30</count>
   </offer>
   <offer>
     <code>740985273098</code>
@@ -1181,7 +1181,7 @@
     <name>Doctor's Best Vitamin D3 5.000 iu 180 softgels</name>
     <price>5148</price>
     <saleprice>4890</saleprice>
-    <count>123</count>
+    <count>122</count>
   </offer>
   <offer>
     <code>670480981207</code>
@@ -1566,7 +1566,7 @@
     <name>Life Flo Iodine orange flavor 59 ml</name>
     <price>5043</price>
     <saleprice>4790</saleprice>
-    <count>69</count>
+    <count>68</count>
   </offer>
   <offer>
     <code>645951405308</code>
@@ -1713,7 +1713,7 @@
     <name>Миноксидил Boosh 5%</name>
     <price>7792</price>
     <saleprice>7402</saleprice>
-    <count>25</count>
+    <count>24</count>
   </offer>
   <offer>
     <code>400000000527</code>
@@ -2210,7 +2210,7 @@
     <name>Nature's Way, Alive! Раз в день для мужчин 50 таблеток</name>
     <price>10516</price>
     <saleprice>9990</saleprice>
-    <count>8</count>
+    <count>7</count>
   </offer>
   <offer>
     <code>033674136638</code>
@@ -3512,7 +3512,7 @@
     <name>NOW Omega-3 (30 капсул)</name>
     <price>3148</price>
     <saleprice>2990</saleprice>
-    <count>11</count>
+    <count>10</count>
   </offer>
   <offer>
     <code>733739016508</code>
@@ -3939,7 +3939,7 @@
     <name>Nutricost L-Citrulline Capsules 500 MG 120 CAPS</name>
     <price>9990</price>
     <saleprice>9490</saleprice>
-    <count>19</count>
+    <count>18</count>
   </offer>
   <offer>
     <code>810014674957</code>
@@ -4205,7 +4205,7 @@
     <name>Solgar Gentle Iron 25mg 90 veg capsules</name>
     <price>8411</price>
     <saleprice>7990</saleprice>
-    <count>4</count>
+    <count>2</count>
   </offer>
   <offer>
     <code>033984012509</code>
@@ -4849,7 +4849,7 @@
     <name>21st Century Calcium Magnesium Zinc + D3 90 таблеток</name>
     <price>3674</price>
     <saleprice>3490</saleprice>
-    <count>404</count>
+    <count>402</count>
   </offer>
   <offer>
     <code>2037453735904</code>
@@ -4884,14 +4884,14 @@
     <name>21st Century Magnesium 250mg 110 tablets</name>
     <price>2622</price>
     <saleprice>2490</saleprice>
-    <count>18</count>
+    <count>17</count>
   </offer>
   <offer>
     <code>2057879124663</code>
     <name>21st Century Magnesium 250mg 110 tablets</name>
     <price>2622</price>
     <saleprice>2490</saleprice>
-    <count>18</count>
+    <count>17</count>
   </offer>
   <offer>
     <code>2039617002969</code>
@@ -4961,14 +4961,14 @@
     <name>21st Century One Daily Women's 100 таблеток</name>
     <price>4622</price>
     <saleprice>4390</saleprice>
-    <count>32</count>
+    <count>30</count>
   </offer>
   <offer>
     <code>2038561616024</code>
     <name>21st Century One Daily Women's 100 таблеток</name>
     <price>4622</price>
     <saleprice>4390</saleprice>
-    <count>32</count>
+    <count>30</count>
   </offer>
   <offer>
     <code>2037719929412</code>
@@ -5486,21 +5486,21 @@
     <name>Doctor's Best Vitamin D3 5.000 iu 180 softgels</name>
     <price>5148</price>
     <saleprice>4890</saleprice>
-    <count>123</count>
+    <count>122</count>
   </offer>
   <offer>
     <code>2036974020322</code>
     <name>Doctor's Best Vitamin D3 5.000 iu 180 softgels</name>
     <price>5148</price>
     <saleprice>4890</saleprice>
-    <count>123</count>
+    <count>122</count>
   </offer>
   <offer>
     <code>2037604971533</code>
     <name>Doctor's Best Vitamin D3 5.000 iu 180 softgels</name>
     <price>5148</price>
     <saleprice>4890</saleprice>
-    <count>123</count>
+    <count>122</count>
   </offer>
   <offer>
     <code>2037596733829</code>
@@ -6326,7 +6326,7 @@
     <name>NOW Omega-3 (30 капсул)</name>
     <price>3148</price>
     <saleprice>2990</saleprice>
-    <count>11</count>
+    <count>10</count>
   </offer>
   <offer>
     <code>2041314841161</code>
