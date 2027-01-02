@@ -383,7 +383,7 @@
     <name>21st Century Zinc 50 мг 60 таблеток</name>
     <price>2411</price>
     <saleprice>2290</saleprice>
-    <count>22</count>
+    <count>21</count>
   </offer>
   <offer>
     <code>740985226728</code>
@@ -397,7 +397,7 @@
     <name>21st Century Zinc Citrate 50 мг 60 таблеток</name>
     <price>2411</price>
     <saleprice>2290</saleprice>
-    <count>9</count>
+    <count>8</count>
   </offer>
   <offer>
     <code>602359460155</code>
@@ -418,7 +418,7 @@
     <name>Bluebonnet Nutrition Vitamin A 3000 mcg 100 softgels</name>
     <price>6411</price>
     <saleprice>6090</saleprice>
-    <count>5</count>
+    <count>4</count>
   </offer>
   <offer>
     <code>743715006829</code>
@@ -670,7 +670,7 @@
     <name>California Gold Nutrition L-Arginine 500 mg 60 veg caps</name>
     <price>4516</price>
     <saleprice>4290</saleprice>
-    <count>11</count>
+    <count>10</count>
   </offer>
   <offer>
     <code>898220011339</code>
@@ -782,7 +782,7 @@
     <name>California Gold Nutrition Vitamin D-3 2000 IU 90 капсул</name>
     <price>3674</price>
     <saleprice>3490</saleprice>
-    <count>11</count>
+    <count>10</count>
   </offer>
   <offer>
     <code>898220010349</code>
@@ -796,7 +796,7 @@
     <name>California Gold Nutrition Vitamin D-3 2000 IU 360 softgels</name>
     <price>9043</price>
     <saleprice>8590</saleprice>
-    <count>4</count>
+    <count>3</count>
   </offer>
   <offer>
     <code>898220010660</code>
@@ -2913,13 +2913,6 @@
     <count>1</count>
   </offer>
   <offer>
-    <code>733739012401</code>
-    <name>Now Calcium Citrate 227 gr</name>
-    <price>10095</price>
-    <saleprice>9590</saleprice>
-    <count>1</count>
-  </offer>
-  <offer>
     <code>733739012531</code>
     <name>Now Calcium Hydroxiapatite Caps 120 caps</name>
     <price>10200</price>
@@ -4968,21 +4961,21 @@
     <name>21st Century Zinc 50 мг 60 таблеток</name>
     <price>2411</price>
     <saleprice>2290</saleprice>
-    <count>22</count>
+    <count>21</count>
   </offer>
   <offer>
     <code>2037602977902</code>
     <name>21st Century Zinc Citrate 50 мг 60 таблеток</name>
     <price>2411</price>
     <saleprice>2290</saleprice>
-    <count>9</count>
+    <count>8</count>
   </offer>
   <offer>
     <code>2037640005070</code>
     <name>21st Century Zinc Citrate 50 мг 60 таблеток</name>
     <price>2411</price>
     <saleprice>2290</saleprice>
-    <count>9</count>
+    <count>8</count>
   </offer>
   <offer>
     <code>2037697149406</code>
@@ -5059,7 +5052,7 @@
     <name>California Gold Nutrition L-Arginine 500 mg 60 veg caps</name>
     <price>4516</price>
     <saleprice>4290</saleprice>
-    <count>11</count>
+    <count>10</count>
   </offer>
   <offer>
     <code>2037621153073</code>
