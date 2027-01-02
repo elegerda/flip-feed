@@ -628,7 +628,7 @@
     <name>California Gold Nutrition Gold C Vitamin C 1000 мг 60 капсул</name>
     <price>7574</price>
     <saleprice>3787</saleprice>
-    <count>4</count>
+    <count>3</count>
   </offer>
   <offer>
     <code>898220009343</code>
@@ -1447,7 +1447,7 @@
     <name>Life Extension Magnesium Citrate 100mg 100 veg capsules</name>
     <price>6622</price>
     <saleprice>6290</saleprice>
-    <count>1</count>
+    <count>0</count>
   </offer>
   <offer>
     <code>737870332060</code>
@@ -1671,7 +1671,7 @@
     <name>Миноксидил Boosh 2%</name>
     <price>7286</price>
     <saleprice>6921</saleprice>
-    <count>8</count>
+    <count>7</count>
   </offer>
   <offer>
     <code>2000000013725</code>
@@ -1685,7 +1685,7 @@
     <name>Kirkland Minoxidil 5% для мужчин 1 флакон 60 мл</name>
     <price>5618</price>
     <saleprice>5337</saleprice>
-    <count>21</count>
+    <count>20</count>
   </offer>
   <offer>
     <code>2040410020623</code>
@@ -2021,7 +2021,7 @@
     <name>NaturesPlus Animal Parade DHA Kidz Cherry Flavor 90 tablets</name>
     <price>14306</price>
     <saleprice>13590</saleprice>
-    <count>1</count>
+    <count>0</count>
   </offer>
   <offer>
     <code>097467299986</code>
@@ -2413,7 +2413,14 @@
     <name>Now Foods Cal- Mag 500/250mg 100 tabs</name>
     <price>7990</price>
     <saleprice>7590</saleprice>
-    <count>3</count>
+    <count>2</count>
+  </offer>
+  <offer>
+    <code>733739059703</code>
+    <name>NOW FOODS PSYLLIUM HUSK 500mg 200 VCAPS</name>
+    <price>8937</price>
+    <saleprice>8490</saleprice>
+    <count>1</count>
   </offer>
   <offer>
     <code>733739046864</code>
@@ -2560,7 +2567,7 @@
     <name>NOW Sunflower Lecithin 1200mg 100 softgels</name>
     <price>8411</price>
     <saleprice>7990</saleprice>
-    <count>2</count>
+    <count>1</count>
   </offer>
   <offer>
     <code>733739017901</code>
@@ -3547,7 +3554,7 @@
     <name>NOW Selenium 100mg 100 tabletes</name>
     <price>3885</price>
     <saleprice>3690</saleprice>
-    <count>4</count>
+    <count>3</count>
   </offer>
   <offer>
     <code>733739047397</code>
@@ -5479,7 +5486,7 @@
     <name>Life Extension Magnesium Citrate 100mg 100 veg capsules</name>
     <price>6622</price>
     <saleprice>6290</saleprice>
-    <count>1</count>
+    <count>0</count>
   </offer>
   <offer>
     <code>2037637263490</code>
@@ -6249,14 +6256,14 @@
     <name>NOW Selenium 100mg 100 tabletes</name>
     <price>3885</price>
     <saleprice>3690</saleprice>
-    <count>4</count>
+    <count>3</count>
   </offer>
   <offer>
     <code>2042110634865</code>
     <name>NOW Selenium 100mg 100 tabletes</name>
     <price>3885</price>
     <saleprice>3690</saleprice>
-    <count>4</count>
+    <count>3</count>
   </offer>
   <offer>
     <code>2038175132435</code>
